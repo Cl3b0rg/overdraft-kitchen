@@ -2,8 +2,8 @@
   "id": "chicken-and-potato-bake",
   "name": "One-Pan Chicken Thighs and Potatoes",
   "summary": "Chicken thighs and potatoes roasted together on one pan with garlic and herbs. Minimal prep, almost no cleanup, and consistently one of the most-recommended beginner recipes online.",
-  "totalCost": 13.4,
-  "costPerServing": 3.35,
+  "totalCost": 14.04,
+  "costPerServing": 3.51,
   "servings": 4,
   "prepTime": "15 min",
   "cookTime": "45 min",
@@ -24,7 +24,7 @@
     {
       "quantity": "800 g",
       "name": "Yukon Gold or russet potatoes, cut into chunks",
-      "costContribution": 0.53
+      "costContribution": 0.70
     },
     {
       "quantity": "1 medium",
@@ -59,7 +59,7 @@
     {
       "quantity": "1 (optional)",
       "name": "lemon, halved",
-      "costContribution": 0.5
+      "costContribution": 0.97
     },
     {
       "quantity": "to taste",
@@ -95,14 +95,14 @@
     "Cut the potatoes into similar-sized pieces so they cook evenly. Too large and they stay raw in the middle; too small and they burn before the chicken is done.",
     "Do not crowd the pan. If pieces are piled on top of each other, they steam instead of roast and won't brown. Use two pans if needed.",
     "The potatoes cook in the chicken fat that drips off during roasting. This is the main reason they taste good.",
-    "A 10 lb bag of russet potatoes runs $1.99. You're using less than half. This is a very cheap ingredient across multiple meals."
+    "A 10 lb bag of russet potatoes runs $3.99. You're using less than half. This is a very cheap ingredient across multiple meals."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Prices verified at Ottawa No Frills, September 2026. Bone-in skin-on thighs $8.82/kg (club pack), 1.2kg = $10.58. Russet potatoes $0.88/kg from 10 lb bag ($1.99). Onion $1.07 each. Oil $0.42/100mL (3 tbsp ≈ 45mL = $0.19)."
+    "notes": "Prices verified at Ottawa No Frills, September 2026. Bone-in skin-on thighs $8.82/kg (club pack), 1.2kg = $10.58. Russet potatoes $0.88/kg from 10 lb bag ($3.99). Onion $1.07 each. Oil $0.42/100mL (3 tbsp ≈ 45mL = $0.19)."
   }
 }

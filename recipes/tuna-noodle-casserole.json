@@ -2,8 +2,8 @@
   "id": "tuna-noodle-casserole",
   "name": "Tuna Noodle Casserole",
   "summary": "Pasta, canned tuna, frozen peas, and cream of mushroom soup baked with a breadcrumb topping. Classic comfort food.",
-  "totalCost": 8.72,
-  "costPerServing": 2.18,
+  "totalCost": 8.89,
+  "costPerServing": 2.22,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "35 min",
@@ -38,7 +38,7 @@
     {
       "quantity": "1 cup (150 g)",
       "name": "frozen peas",
-      "costContribution": 0.5
+      "costContribution": 0.67
     },
     {
       "quantity": "1 stalk",
@@ -114,7 +114,7 @@
     "Any short pasta shape works. Egg noodles are traditional but not required."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"

@@ -2,8 +2,8 @@
   "id": "egg-fried-rice",
   "name": "Egg Fried Rice",
   "summary": "Leftover or fresh rice stir-fried with eggs, frozen vegetables, and soy sauce. Ready in 20 minutes.",
-  "totalCost": 5.13,
-  "costPerServing": 1.28,
+  "totalCost": 5.61,
+  "costPerServing": 1.40,
   "servings": 4,
   "prepTime": "5 min",
   "cookTime": "20 min",
@@ -29,7 +29,7 @@
     {
       "quantity": "250 g",
       "name": "frozen mixed vegetables (peas, corn, carrots, green beans)",
-      "costContribution": 0.65
+      "costContribution": 1.13
     },
     {
       "quantity": "3",
@@ -101,7 +101,7 @@
     "Frozen mixed vegetables are cheaper per kilogram than individual frozen vegetables."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"

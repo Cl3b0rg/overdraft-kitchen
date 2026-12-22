@@ -2,8 +2,8 @@
   "id": "sheet-pan-sausage-potatoes",
   "name": "Sheet-Pan Sausage and Potatoes",
   "summary": "Sausage, potatoes, carrots, and onion roasted on one tray. Almost no cleanup.",
-  "totalCost": 7.87,
-  "costPerServing": 1.97,
+  "totalCost": 8.07,
+  "costPerServing": 2.02,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "35 min",
@@ -22,7 +22,7 @@
     {
       "quantity": "900 g",
       "name": "russet potatoes, cut into chunks",
-      "costContribution": 0.59
+      "costContribution": 0.79
     },
     {
       "quantity": "2 medium",
@@ -80,11 +80,11 @@
     "Leftovers reheat well in a hot pan."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa Walmart",
       "Ottawa No Frills"
     ],
-    "notes": "Prices verified at Ottawa No Frills, September 2026. Smoked kielbasa $1.06/100g (375g = $3.99). Russet potatoes $0.66/kg (900g = $0.59). Onion $1.07 each. Carrots $2.93/kg (300g = $0.88). Oil $0.42/100mL."
+    "notes": "Prices verified at Ottawa No Frills, September 2026. Smoked kielbasa $1.06/100g (375g = $3.99). Russet potatoes $0.88/kg (900g = $0.79). Onion $1.07 each. Carrots $2.93/kg (300g = $0.88). Oil $0.42/100mL."
   }
 }

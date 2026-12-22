@@ -2,8 +2,8 @@
   "id": "pork-cabbage-rice-bowl",
   "name": "Pork and Cabbage Rice Bowl",
   "summary": "Ground pork fried down with shredded cabbage over rice. Cheap and quick.",
-  "totalCost": 8.49,
-  "costPerServing": 2.12,
+  "totalCost": 8.06,
+  "costPerServing": 2.02,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "20 min",
@@ -13,8 +13,8 @@
     "cabbage"
   ],
   "ingredients": [
-    { "quantity": "350 g", "name": "ground pork", "costContribution": 3.49 },
-    { "quantity": "1/2 head (about 500 g)", "name": "green cabbage, shredded", "costContribution": 2.99 },
+    { "quantity": "350 g", "name": "ground pork", "costContribution": 3.87 },
+    { "quantity": "1/2 head (about 500 g)", "name": "green cabbage, shredded", "costContribution": 2.18 },
     { "quantity": "300 g", "name": "dry long-grain white rice", "costContribution": 0.75 },
     { "quantity": "4 cloves", "name": "garlic, minced", "costContribution": 0.32 },
     { "quantity": "3 tbsp", "name": "soy sauce", "costContribution": 0.23 },
@@ -49,16 +49,16 @@
     "notes": "Use tamari in place of soy sauce for a fully gluten-free bowl. Everything else is naturally gluten-free."
   },
   "budgetNotes": [
-    "Ground pork is one of the cheapest meats on the site at about $10/kg — this bowl leans on it.",
+    "Ground pork is one of the cheapest meats on the site at about $11/kg — this bowl leans on it.",
     "You buy a whole head of cabbage; the other half keeps for slaw, soup, or a second batch.",
     "A splash of rice vinegar at the end brightens the whole thing if you have it."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa Walmart",
       "Ottawa No Frills"
     ],
-    "notes": "Prices verified at Ottawa No Frills, September 2026. Ground pork $9.98/kg (350g = $3.49). Green cabbage priced at the full head cost ($2.99) per the whole-item rule even though half is used. Rice $0.25/100g from 2kg bag ($5.00). Soy sauce $0.51/100mL. Garlic $0.08/clove. Green onions ~$0.25/stalk. Oil $0.42/100mL. Ground ginger estimated."
+    "notes": "Prices verified at Ottawa No Frills, September 2026. Ground pork $11.04/kg (350g = $3.86). Green cabbage priced at the full head cost ($2.18) per the whole-item rule even though half is used. Rice $0.25/100g from 2kg bag ($5.00). Soy sauce $0.51/100mL. Garlic $0.08/clove. Green onions ~$0.25/stalk. Oil $0.42/100mL. Ground ginger estimated."
   }
 }

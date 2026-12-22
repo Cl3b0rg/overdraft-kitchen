@@ -2,8 +2,8 @@
   "id": "chicken-rice-soup",
   "name": "Chicken and Rice Soup",
   "summary": "A simple broth-based soup with chicken thighs, rice, and vegetables. Works when you are sick, tired, or broke.",
-  "totalCost": 9.31,
-  "costPerServing": 2.33,
+  "totalCost": 9.84,
+  "costPerServing": 2.46,
   "servings": 4,
   "prepTime": "15 min",
   "cookTime": "40 min",
@@ -48,7 +48,7 @@
     {
       "quantity": "900 mL",
       "name": "chicken broth",
-      "costContribution": 1.69
+      "costContribution": 2.22
     },
     {
       "quantity": "500 mL",
@@ -109,11 +109,11 @@
     "Frozen corn or frozen peas added in the last 5 minutes add nutrition at low cost."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Prices verified at Ottawa No Frills, September 2026. Bone-in skin-on chicken thighs $8.82/kg (No Frills club pack). Broth $1.69/900mL carton. Rice $0.25/100g. Onion $1.07 each. Carrots $2.93/kg. Celery $2.99/bunch."
+    "notes": "Prices verified at Ottawa No Frills, September 2026. Bone-in skin-on chicken thighs $8.82/kg (No Frills club pack). Broth $2.22/900mL carton. Rice $0.25/100g. Onion $1.07 each. Carrots $2.93/kg. Celery $2.99/bunch."
   }
 }

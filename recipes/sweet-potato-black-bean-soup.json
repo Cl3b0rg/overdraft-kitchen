@@ -2,8 +2,8 @@
   "id": "sweet-potato-black-bean-soup",
   "name": "Sweet Potato and Black Bean Soup",
   "summary": "Diced sweet potatoes and black beans simmered in a spiced tomato broth until thick.",
-  "totalCost": 11.55,
-  "costPerServing": 2.89,
+  "totalCost": 12.08,
+  "costPerServing": 3.02,
   "servings": 4,
   "prepTime": "15 min",
   "cookTime": "30 min",
@@ -35,7 +35,7 @@
     {
       "quantity": "1 can (900 mL)",
       "name": "chicken or vegetable broth",
-      "costContribution": 1.69
+      "costContribution": 2.22
     },
     {
       "quantity": "500 mL",
@@ -109,10 +109,10 @@
     "This is a thick soup, not a brothy one. The partial mashing step is what makes it feel substantial without adding ingredients."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills"
     ],
-    "notes": "Sweet potatoes $5.49/kg (~$2.49/lb), 600g = $3.29. Black beans $1.50 × 2 = $3.00. Diced tomatoes $2.00. Broth (Campbell's 900mL) $1.69. Onion $1.07. Garlic $0.08 × 3 = $0.24. Oil $0.06. Cumin/chili/paprika estimated $0.18. Salt/pepper $0.02. Total: $11.55."
+    "notes": "Sweet potatoes $5.49/kg (~$2.49/lb), 600g = $3.29. Black beans $1.50 × 2 = $3.00. Diced tomatoes $2.00. Broth (Campbell's 900mL) $2.22. Onion $1.07. Garlic $0.08 × 3 = $0.24. Oil $0.06. Cumin/chili/paprika estimated $0.18. Salt/pepper $0.02. Total: $12.08."
   }
 }

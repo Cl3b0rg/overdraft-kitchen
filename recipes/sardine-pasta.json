@@ -2,8 +2,8 @@
   "id": "sardine-pasta",
   "name": "Sardine Pasta",
   "summary": "Pasta with canned sardines, tomatoes, garlic, and chili. Faster than it sounds, cheaper than it tastes.",
-  "totalCost": 7.04,
-  "costPerServing": 1.76,
+  "totalCost": 8.40,
+  "costPerServing": 2.10,
   "servings": 4,
   "prepTime": "5 min",
   "cookTime": "20 min",
@@ -23,7 +23,7 @@
     {
       "quantity": "2 cans (106 g each)",
       "name": "sardines in olive oil",
-      "costContribution": 3.58
+      "costContribution": 4.94
     },
     {
       "quantity": "1 can (796 mL)",
@@ -94,11 +94,11 @@
     "Tuna (2 cans, drained) can substitute for sardines at roughly the same price."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Prices verified at Ottawa No Frills, September 2026. Pasta $0.22/100g from 900g bag. Diced tomatoes $2.00/796mL can. Garlic $0.08/clove. Sardines estimated at store-brand price (~$1.79/can). Oil $0.42/100mL."
+    "notes": "Prices verified at Ottawa No Frills, September 2026. Pasta $0.22/100g from 900g bag. Diced tomatoes $2.00/796mL can. Garlic $0.08/clove. Sardines $2.47/106 g can (Brunswick, Walmart regular, December 2026). Oil $0.42/100mL."
   }
 }

@@ -2,8 +2,8 @@
   "id": "taco-soup",
   "name": "Taco Soup",
   "summary": "Ground beef, beans, corn, and canned tomatoes simmered with taco spices. One of the most-saved recipes on Pinterest and Reddit for years, and it's obvious why.",
-  "totalCost": 14.25,
-  "costPerServing": 3.56,
+  "totalCost": 14.66,
+  "costPerServing": 3.67,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "25 min",
@@ -29,7 +29,7 @@
     {
       "quantity": "1 can (341 mL)",
       "name": "corn kernels, drained (or 250 g frozen)",
-      "costContribution": 1.25
+      "costContribution": 1.37
     },
     {
       "quantity": "1 can (796 mL)",
@@ -69,7 +69,7 @@
     {
       "quantity": "500 mL",
       "name": "chicken or beef broth",
-      "costContribution": 0.94
+      "costContribution": 1.23
     },
     {
       "quantity": "to taste",
@@ -107,11 +107,11 @@
     "Toppings (sour cream, cheese, chips) are not included in the cost. The soup is complete without them."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa Walmart",
       "Ottawa No Frills"
     ],
-    "notes": "Prices verified at Ottawa No Frills, September 2026. Lean ground beef $20.00/kg (Butcher's Choice 450g pkg at $9.00). Kidney beans $1.50/540mL can. Corn $1.25/341mL can. Diced tomatoes $2.00/796mL can. Onion $1.07 each. Garlic $0.08/clove. Broth $1.69/900mL carton (500mL = $0.83)."
+    "notes": "Prices verified at Ottawa No Frills, September 2026. Lean ground beef $20.00/kg (Butcher's Choice 450g pkg at $9.00). Kidney beans $1.50/540mL can. Corn $1.37/341mL can. Diced tomatoes $2.00/796mL can. Onion $1.07 each. Garlic $0.08/clove. Broth $2.22/900mL carton (500mL = $1.23)."
   }
 }

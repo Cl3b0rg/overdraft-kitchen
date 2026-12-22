@@ -2,8 +2,8 @@
   "id": "placki-ziemniaczane",
   "name": "Placki Ziemniaczane (Potato Pancakes)",
   "summary": "Grated potato and onion fried into crisp pancakes, served with sour cream.",
-  "totalCost": 5.05,
-  "costPerServing": 1.26,
+  "totalCost": 5.38,
+  "costPerServing": 1.35,
   "servings": 4,
   "prepTime": "20 min",
   "cookTime": "30 min",
@@ -19,7 +19,7 @@
     {
       "quantity": "1.5 kg",
       "name": "russet potatoes, peeled",
-      "costContribution": 0.99
+      "costContribution": 1.32
     },
     {
       "quantity": "1",
@@ -76,22 +76,22 @@
       {
         "ingredient": "all-purpose flour (60 g)",
         "substitute": "3 tbsp cornstarch, or simply more of the saved potato starch",
-        "costNote": "About $0.10; the total stays around $5"
+        "costNote": "About $0.10; the total stays around $5.50"
       }
     ],
     "notes": "Potatoes, onion, eggs, and sour cream are naturally gluten-free. The small amount of flour is the only source of gluten."
   },
   "budgetNotes": [
-    "Under $1.30 a serving.",
+    "Under $1.40 a serving.",
     "Squeezing out the liquid is what makes them crisp. Wet batter makes soggy pancakes.",
     "In Poland they're eaten with sour cream for a savoury meal, or with sugar or applesauce as a sweet one. Both are traditional."
   ],
   "pricingMetadata": {
-    "updatedAt": "November 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Russets $0.66/kg. Onion $1.07. Eggs $0.33 each. Flour $0.10/100 g. Oil $0.42/100 mL. Sour cream $2.80/500 mL (No Name, estimate)."
+    "notes": "Russets $0.88/kg. Onion $1.07. Eggs $0.33 each. Flour $0.10/100 g. Oil $0.42/100 mL. Sour cream $2.80/500 mL (No Name, estimate)."
   }
 }

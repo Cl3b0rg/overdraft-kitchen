@@ -105,7 +105,7 @@ The footer text is in the `pageLayout` function inside `build.js`. Update it as 
 - Use the validated price list below for ALL ingredient costs — do not guess
 - Price ingredients proportionally (if a 2 kg bag is $5.00 and recipe uses 300 g: $5.00 × 300/2000 = $0.75)
 - Never hardcode totals that contradict the sum of ingredient costContributions
-- Sources: No Frills (nofrills.ca) and Walmart Canada (walmart.ca), Ottawa, verified September 2026, re-confirmed November 2026
+- Sources: No Frills (nofrills.ca) and Walmart Canada (walmart.ca), Ottawa, verified September 2026, re-checked December 2026
 - Round to two decimal places; mark anything not in the list below as an estimate
 - **Whole-item vegetables:** If a recipe uses half a head of cabbage, half an onion, half a head of lettuce, or any similar partial-unit of a whole vegetable, price it at the full item cost — not the fractional portion. The consumer must purchase the whole item. This applies to: onions, cabbage heads, lettuce heads, and any other vegetable sold as a single whole unit. It does NOT apply to bunched items like celery or green onions, where individual stalks can be taken without deterioration.
 
@@ -122,7 +122,7 @@ https://backflipp.wishabi.com/flipp/items/search?q=ITEM&postal_code=K1P1J1
 - The r/ottawa "Weekly Grocery Review" threads are a good human-curated cross-check when accessible, but cannot be fetched directly.
 - **Flyer prices are temporary SALES.** Do not rewrite recipe baselines to chase weekly sales — the validated table below is meant to hold regular/typical prices so recipes don't bounce over $20 when a sale ends. Only revise a baseline when an item is consistently cheaper across many chains over multiple weeks.
 
-## Validated ingredient prices (re-confirmed November 2026, Ottawa)
+## Validated ingredient prices (re-checked December 2026, Ottawa)
 
 Prices are from No Frills (nofrills.ca) unless noted. Use these exact rates when calculating costContribution values.
 
@@ -130,7 +130,9 @@ Prices are from No Frills (nofrills.ca) unless noted. Use these exact rates when
 
 Verified at Ottawa No Frills, May 23 2026. Re-confirmed against live Flipp flyer data, September 2026: regular prices stable vs the August table (medium ground beef $8.50/450 g, whole chicken $15/1.7 kg, boneless thighs $7.75/lb, No Name beans $1.50 all confirmed). Packaged ground pork sits near $5.00/450 g but is held at the $9.98/kg baseline pending a sustained trend. This month's sales (butter $4.97, sweet potato $1.99/lb, eggs $4.44, coconut milk $1.77) not chased into baselines.
 
-Re-confirmed against live Flipp data, November 25 2026: no baseline changed. Regular prices matched the table: Great Value eggs $3.93, Sealtest 2 L milk $5.48, No Name/Great Value beans ~$1.50, diced tomatoes ~$2.00, Great Value red lentils $2.97, Great Value bread $2.48, frozen mixed vegetables $3.37/750 g, Chaokoh coconut milk $2.47, Loblaws-banner medium ground beef $8.50/450 g. Walmart's regular prices for 3 lb carrots and onions ($2.74), celery ($1.97) and medium ground beef ($6.98/450 g) are lower, but that's a single snapshot and they were held. **Watch: chicken/beef broth.** Walmart's regular price for Campbell's 900 mL is now $2.22 (London Drugs $3.29). No Frills had it on flyer at $1.50, so the $1.69 No Frills baseline is held, but if No Frills' regular price is confirmed above ~$2.00, re-check Beef and Barley Soup: it reaches $15.64 at $2.22 (still under the $20 cap). This week's sales not chased: whole chicken $1.99/lb (No Frills), chicken breast $4.88/lb (No Frills), pork half loin $1.99/lb (No Frills), bone-in thighs $2.99/lb (Loblaws), green cabbage $0.49/lb (No Frills), Gay Lea butter $4.97.
+Re-confirmed against live Flipp data, November 25 2026: no baseline changed. Regular prices matched the table: Great Value eggs $3.93, Sealtest 2 L milk $5.48, No Name/Great Value beans ~$1.50, diced tomatoes ~$2.00, Great Value red lentils $2.97, Great Value bread $2.48, frozen mixed vegetables $3.37/750 g, Chaokoh coconut milk $2.47, Loblaws-banner medium ground beef $8.50/450 g. Walmart's regular prices for 3 lb carrots and onions ($2.74), celery ($1.97) and medium ground beef ($6.98/450 g) are lower, but that's a single snapshot and they were held. **Watch (resolved December 2026, see below): chicken/beef broth.** Walmart's regular price for Campbell's 900 mL is now $2.22 (London Drugs $3.29). No Frills had it on flyer at $1.50, so the $1.69 No Frills baseline is held, but if No Frills' regular price is confirmed above ~$2.00, re-check Beef and Barley Soup: it reaches $15.64 at $2.22 (still under the $20 cap). This week's sales not chased: whole chicken $1.99/lb (No Frills), chicken breast $4.88/lb (No Frills), pork half loin $1.99/lb (No Frills), bone-in thighs $2.99/lb (Loblaws), green cabbage $0.49/lb (No Frills), Gay Lea butter $4.97.
+
+Re-checked against live Flipp data, December 22 2026. **Baselines raised:** russet potatoes $2.99 → $3.99/10 lb (No Frills and Food Basics both at $3.99), broth $1.69 → $2.22/900 mL (Walmart regular, unchanged since November; no No Frills price was listed), lean ground pork $4.49 → $4.97/450 g (Walmart; Food Basics family pack is $4.99/lb), canned corn $1.25 → $1.37 (Great Value). Beef and Barley Soup is now $15.64. **Lower prices held, not chased:** medium ground beef ($6.98/450 g Walmart, $7.49/lb Food Basics), carrots $2.74/3 lb, celery $1.97, coconut milk $1.94 (Grace). **Could not confirm:** smoked kielbasa at ~$10.60/kg (Brandt was $4.48/250 g, about $18/kg), refried beans at $1.79, and bone-in thighs at $8.82/kg (the only advertised pack was Maple Leaf at Superstore, up to 925 g for $10, about $10.80/kg). Check these in store.
 
 Estimates used by the November 2026 recipes (Walmart regular prices, not sales; not part of the validated table): Great Value pasta sauce $1.97/680 mL, Great Value frozen peas $3.37/750 g, Cheemo pierogies $3.47/907 g, Mr. Noodles $0.48/85 g, Billy Bee honey $9.98/1 kg. Indian set: Khaas plain yogurt (dahi) $3.28/750 g, Everest garam masala $2.88/100 g, Your Fresh Market dinner rolls $3.97/12, lemons $0.97 each (whole item). Mexican set: corn tortillas moved to the table below (La Burrita, Food Basics). Limes $0.77 each (whole item), zucchini $0.66 each (whole item), Great Value bacon $3.97/pack (375 g assumed), La Costeña refried beans $3.87/546 mL (not used; homemade from $1.50 pintos instead). Chipotles in adobo, hominy, queso fresco and masa harina didn't appear in Ottawa Flipp data, so those dishes or ingredients were avoided or substituted. Polish set: Great Value cottage cheese $4.48/500 g (stands in for twaróg), No Name dill pickles $3.50/1 L (No Frills), fresh dill $0.77/bunch (Your Fresh Market). Twaróg, fermented pickles (ogórki kiszone) and łazanki noodles aren't in Ottawa chain-store data.
 
@@ -141,7 +143,7 @@ Estimates used by the November 2026 recipes (Walmart regular prices, not sales; 
 | Medium ground beef (club pack) | per kg | — | **$15.41/kg** |
 | Ground turkey (Maple Leaf / PC Blue Menu) | 454 g pkg | $9.00 | **$19.82/kg** ($9.00/pkg) |
 | Ground chicken | 454 g pkg | $9.00 | **$19.82/kg** ($9.00/pkg) |
-| Ground pork (lean, Butcher's Choice) | 450 g pkg | $4.49 | **$9.98/kg** ($4.49/pkg) |
+| Ground pork (lean) | 450 g pkg | $4.97 | **$11.04/kg** ($4.97/pkg) |
 | Ground pork (club pack) | per kg | — | **$11.00/kg** |
 | **Bone-in skin-on chicken thighs (club pack)** | per kg | $8.82 | **$8.82/kg** — use for soups, stews, braises, adobo |
 | Boneless skinless chicken thighs | per kg | $17.64 | **$17.64/kg** — expensive; avoid unless recipe requires it |
@@ -166,9 +168,9 @@ Estimates used by the November 2026 recipes (Walmart regular prices, not sales; 
 | Red kidney beans | 540 mL | $1.50 | No Name |
 | Chickpeas | 540 mL | $1.50 | No Name |
 | White kidney beans | 540 mL | $1.50 | No Name |
-| Corn kernels | 341 mL | $1.25 | No Name |
-| Chicken broth | 900 mL | $1.69 | Campbell's — cheapest; No Name is $1.79 |
-| Beef broth | 900 mL | $1.69 | Campbell's — same price as chicken broth |
+| Corn kernels | 341 mL | $1.37 | Great Value (Walmart) |
+| Chicken broth | 900 mL | $2.22 | Campbell's (Walmart regular) |
+| Beef broth | 900 mL | $2.22 | Campbell's — same price as chicken broth |
 | Coconut milk (full-fat) | 400 mL | $2.97 | Thai Kitchen (Walmart); cheaper alternatives: Chaokoh/Aroy-D $2.47, Grace $1.94 |
 | Tomato paste | 156 mL | ~$1.00 | No Name (estimate) |
 
@@ -176,7 +178,7 @@ Estimates used by the November 2026 recipes (Walmart regular prices, not sales; 
 
 | Ingredient | Format | Price | Per-unit rate |
 |---|---|---|---|
-| Russet potatoes | 10 lb bag (Farmer's Market) | $2.99 | $0.66/kg |
+| Russet potatoes | 10 lb bag (Farmer's Market) | $3.99 | $0.88/kg |
 | Yellow/white potatoes | 5 lb bag (PC) | $4.99–$5.49 | ~$2.20–2.42/kg |
 | Yellow onions | 3 lb bag (Farmer's Market) | $2.99 | $2.20/kg; ~$1.07 each |
 | Green onions | 1 bunch | $1.99 | — |
@@ -231,10 +233,10 @@ Estimates used by the November 2026 recipes (Walmart regular prices, not sales; 
 4 cloves garlic from 3-bulb bag ($0.99):   $0.99 ÷ 3 bulbs ÷ 4 cloves = $0.08/clove × 4 = $0.33
 450 g chicken thighs at $8.82/kg:     $8.82 × 0.45 = $3.97
 500 g lean ground beef at $20/kg:     $20.00 × 0.50 = $10.00
-250 mL chicken broth from 900 mL ($1.69):  $1.69 × (250 ÷ 900) = $0.47
+250 mL chicken broth from 900 mL ($2.22):  $2.22 × (250 ÷ 900) = $0.62
 1 can diced tomatoes (796 mL):        $2.00 (fixed price)
 1 can black beans (540 mL):           $1.50 (fixed price)
-1 kg russet potatoes from 10 lb bag ($2.99): $2.99 × (1000 ÷ 4536) = $0.66
+1 kg russet potatoes from 10 lb bag ($3.99): $3.99 × (1000 ÷ 4536) = $0.88
 250 mL milk from 2 L container ($5.48):   $5.48 × (250 ÷ 2000) = $0.69
 0.5 head green cabbage (whole item rule):  $2.18 (full head — do not halve)
 1 whole onion:                         $1.07 (from 3 lb bag at $2.99/bag)

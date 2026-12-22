@@ -2,8 +2,8 @@
   "id": "curried-potato-chickpeas",
   "name": "Curried Potato and Chickpeas",
   "summary": "Diced potatoes and chickpeas simmered in a spiced tomato and coconut milk sauce — a cheap, filling vegan curry.",
-  "totalCost": 8.95,
-  "costPerServing": 2.24,
+  "totalCost": 9.12,
+  "costPerServing": 2.28,
   "servings": 4,
   "prepTime": "15 min",
   "cookTime": "30 min",
@@ -21,7 +21,7 @@
     {
       "quantity": "800 g",
       "name": "russet potatoes, peeled and diced",
-      "costContribution": 0.53
+      "costContribution": 0.70
     },
     {
       "quantity": "1 can (540 mL)",
@@ -116,10 +116,10 @@
     "Serve with rice cooked separately; rice is not included in this cost. 300g dry rice for 4 people adds about $0.75."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills"
     ],
-    "notes": "Russet potatoes $0.88/kg (Farmer's Market 10lb bag $1.99), 800g = $0.35. Chickpeas $1.50. Diced tomatoes $2.00. Coconut milk Thai Kitchen 400mL = $2.80. Onion $1.07. Garlic $0.08 × 4 = $0.32. Ginger fresh estimate $0.20. Oil $0.06/tbsp × 2 = $0.12. Spices estimated $0.22. Cauliflower verified at $6.99/head at Ottawa No Frills — not used."
+    "notes": "Russet potatoes $0.88/kg (Farmer's Market 10lb bag $3.99), 800g = $0.35. Chickpeas $1.50. Diced tomatoes $2.00. Coconut milk Thai Kitchen 400mL = $2.80. Onion $1.07. Garlic $0.08 × 4 = $0.32. Ginger fresh estimate $0.20. Oil $0.06/tbsp × 2 = $0.12. Spices estimated $0.22. Cauliflower verified at $6.99/head at Ottawa No Frills — not used."
   }
 }

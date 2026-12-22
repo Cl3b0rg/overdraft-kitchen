@@ -2,8 +2,8 @@
   "id": "enfrijoladas",
   "name": "Enfrijoladas",
   "summary": "Corn tortillas filled with scrambled egg and folded under a smooth black bean sauce, topped with cheese and sour cream.",
-  "totalCost": 11.4,
-  "costPerServing": 2.85,
+  "totalCost": 11.55,
+  "costPerServing": 2.89,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "20 min",
@@ -39,7 +39,7 @@
     {
       "quantity": "250 mL",
       "name": "chicken or vegetable broth",
-      "costContribution": 0.47
+      "costContribution": 0.62
     },
     {
       "quantity": "1 tsp",
@@ -102,12 +102,12 @@
     "The bean sauce thickens as it sits, so loosen it with water before reheating."
   ],
   "pricingMetadata": {
-    "updatedAt": "November 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart",
       "Ottawa Food Basics"
     ],
-    "notes": "Corn tortillas $2.99/454 g pack of 12 (La Burrita, Food Basics regular price, November 2026; $0.25 each). Black beans $1.50/540 mL (No Name). Eggs $0.33 each. Broth $1.69/900 mL. Cheddar $1.43/100 g (site estimate; stands in for queso fresco, which isn't reliably stocked). Sour cream $2.80/500 mL (No Name, estimate). Onion $1.07 each (whole-item rule). Garlic $0.08/clove. Oil $0.42/100 mL. Rice $0.25/100 g. Spices estimated at ~$0.05/tsp."
+    "notes": "Corn tortillas $2.99/454 g pack of 12 (La Burrita, Food Basics regular price, November 2026; $0.25 each). Black beans $1.50/540 mL (No Name). Eggs $0.33 each. Broth $2.22/900 mL. Cheddar $1.43/100 g (site estimate; stands in for queso fresco, which isn't reliably stocked). Sour cream $2.80/500 mL (No Name, estimate). Onion $1.07 each (whole-item rule). Garlic $0.08/clove. Oil $0.42/100 mL. Rice $0.25/100 g. Spices estimated at ~$0.05/tsp."
   }
 }

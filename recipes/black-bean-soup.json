@@ -2,8 +2,8 @@
   "id": "black-bean-soup",
   "name": "Black Bean Soup",
   "summary": "Canned black beans simmered with tomato and cumin, then mashed in the pot. Served over rice.",
-  "totalCost": 10.38,
-  "costPerServing": 2.6,
+  "totalCost": 10.91,
+  "costPerServing": 2.73,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "30 min",
@@ -46,7 +46,7 @@
     {
       "quantity": "900 mL",
       "name": "vegetable broth (or chicken broth)",
-      "costContribution": 1.69
+      "costContribution": 2.22
     },
     {
       "quantity": "2 tsp",
@@ -98,11 +98,11 @@
     "Rinsing the canned beans removes a good share of the sodium."
   ],
   "pricingMetadata": {
-    "updatedAt": "November 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Black beans $1.50/540 mL (No Name). Diced tomatoes $2.00/796 mL (No Name). Broth $1.69/900 mL (Campbell's; vegetable broth assumed the same price as chicken, estimate). Onion $1.07 each. Garlic $0.08/clove. Oil $0.42/100 mL. Rice $0.25/100 g. Spices estimated."
+    "notes": "Black beans $1.50/540 mL (No Name). Diced tomatoes $2.00/796 mL (No Name). Broth $2.22/900 mL (Campbell's; vegetable broth assumed the same price as chicken, estimate). Onion $1.07 each. Garlic $0.08/clove. Oil $0.42/100 mL. Rice $0.25/100 g. Spices estimated."
   }
 }

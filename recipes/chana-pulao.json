@@ -2,8 +2,8 @@
   "id": "chana-pulao",
   "name": "Chana Pulao",
   "summary": "Basmati-style rice cooked with chickpeas, peas, and whole spices in broth, served with a quick yogurt raita.",
-  "totalCost": 8.84,
-  "costPerServing": 2.21,
+  "totalCost": 9.19,
+  "costPerServing": 2.30,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "30 min",
@@ -80,7 +80,7 @@
     {
       "quantity": "600 mL",
       "name": "vegetable or chicken broth",
-      "costContribution": 1.13
+      "costContribution": 1.48
     },
     {
       "quantity": "250 g",
@@ -118,16 +118,16 @@
   },
   "budgetNotes": [
     "Substitution: plain long-grain white rice replaces basmati, which costs about twice as much. The taste changes: basmati is more fragrant and its grains stay longer and fluffier. Long-grain rice tastes plainer and is a little stickier. Rinsing it well helps. Use basmati if you have it, with the same water.",
-    "Skip the yogurt and use vegetable broth to make it vegan, at about $7.75 total.",
+    "Skip the yogurt and use vegetable broth to make it vegan, at about $8.10 total.",
     "Rinsing the rice is what keeps the grains separate instead of mushy.",
     "Good with a fried egg on top for extra protein, about $0.33 a person."
   ],
   "pricingMetadata": {
-    "updatedAt": "November 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Chickpeas $1.50/540 mL (No Name). Broth $1.69/900 mL (Campbell's; 600 mL = $1.13; vegetable broth assumed same price, estimate). Frozen peas $3.37/750 g (Great Value, estimate). Plain yogurt $3.28/750 g (Khaas dahi, Walmart regular, November 2026; estimate, not in validated table). Onion $1.07 each (whole-item rule). Garlic $0.08/clove. Oil $0.42/100 mL (No Name). Rice $0.25/100 g (No Name 2 kg). Ginger estimated at $0.20/tbsp (site estimate). Ground spices estimated at ~$0.05/tsp; garam masala $2.88/100 g (Everest, Walmart regular, November 2026; estimate)."
+    "notes": "Chickpeas $1.50/540 mL (No Name). Broth $2.22/900 mL (Campbell's; 600 mL = $1.48; vegetable broth assumed same price, estimate). Frozen peas $3.37/750 g (Great Value, estimate). Plain yogurt $3.28/750 g (Khaas dahi, Walmart regular, November 2026; estimate, not in validated table). Onion $1.07 each (whole-item rule). Garlic $0.08/clove. Oil $0.42/100 mL (No Name). Rice $0.25/100 g (No Name 2 kg). Ginger estimated at $0.20/tbsp (site estimate). Ground spices estimated at ~$0.05/tsp; garam masala $2.88/100 g (Everest, Walmart regular, November 2026; estimate)."
   }
 }

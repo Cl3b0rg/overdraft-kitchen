@@ -2,8 +2,8 @@
   "id": "sausage-potato-soup",
   "name": "Sausage and Potato Soup",
   "summary": "A thick, smoky soup with kielbasa, potatoes, and vegetables. The kind of thing that fixes a bad day.",
-  "totalCost": 8.94,
-  "costPerServing": 2.23,
+  "totalCost": 9.67,
+  "costPerServing": 2.42,
   "servings": 4,
   "prepTime": "15 min",
   "cookTime": "35 min",
@@ -23,7 +23,7 @@
     {
       "quantity": "900 g",
       "name": "Russet or yellow potatoes, diced",
-      "costContribution": 0.59
+      "costContribution": 0.79
     },
     {
       "quantity": "1 large",
@@ -48,7 +48,7 @@
     {
       "quantity": "900 mL",
       "name": "chicken or vegetable broth",
-      "costContribution": 1.69
+      "costContribution": 2.22
     },
     {
       "quantity": "250 mL",
@@ -115,11 +115,11 @@
     "Leftover soup thickens significantly overnight. Thin with water or broth when reheating."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Prices verified at Ottawa No Frills, September 2026. Russet potatoes $0.88/kg from 10 lb bag. Broth $1.69/900mL carton. Onion $1.07 each. Carrots $2.93/kg. Celery $2.99/bunch. Kielbasa at standard shelf price."
+    "notes": "Prices verified at Ottawa No Frills, September 2026. Russet potatoes $0.88/kg from 10 lb bag. Broth $2.22/900mL carton. Onion $1.07 each. Carrots $2.93/kg. Celery $2.99/bunch. Kielbasa at standard shelf price."
   }
 }

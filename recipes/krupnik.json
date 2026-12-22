@@ -2,8 +2,8 @@
   "id": "krupnik",
   "name": "Krupnik (Polish Barley Soup)",
   "summary": "An ancient Polish peasant soup of pearl barley, potato, carrot, celery, and onion in chicken broth with bay leaves and dried marjoram. The barley thickens it as it cooks.",
-  "totalCost": 6.58,
-  "costPerServing": 1.65,
+  "totalCost": 7.14,
+  "costPerServing": 1.79,
   "servings": 4,
   "prepTime": "15 min",
   "cookTime": "45 min",
@@ -18,7 +18,7 @@
     {
       "quantity": "900 mL",
       "name": "No Name chicken broth",
-      "costContribution": 1.69
+      "costContribution": 2.22
     },
     {
       "quantity": "900 mL",
@@ -33,7 +33,7 @@
     {
       "quantity": "3 medium",
       "name": "russet potatoes, peeled and diced",
-      "costContribution": 0.5
+      "costContribution": 0.53
     },
     {
       "quantity": "2 medium",
@@ -118,10 +118,10 @@
     "Adding a beaten egg swirled in during the last few minutes increases protein and calories at minimal cost."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills"
     ],
-    "notes": "Broth $1.69/900mL. Barley PC Blue Menu $2.50/450g; 225g = $1.25. Potatoes $0.88/kg; 3 medium ≈ 750g = $0.33. Carrots $2.93/kg; 2 medium ≈ 200g = $0.59. Celery $2.99/bunch; 2 stalks = $0.60. Onion $1.07. Garlic $0.08 × 2 = $0.16. Butter $1.36/100g; 3 tbsp ≈ 42g = $0.57."
+    "notes": "Broth $2.22/900mL. Barley PC Blue Menu $2.50/450g; 225g = $1.25. Potatoes $0.88/kg; 3 medium ≈ 750g = $0.66 Carrots $2.93/kg; 2 medium ≈ 200g = $0.59. Celery $2.99/bunch; 2 stalks = $0.60. Onion $1.07. Garlic $0.08 × 2 = $0.16. Butter $1.36/100g; 3 tbsp ≈ 42g = $0.57."
   }
 }

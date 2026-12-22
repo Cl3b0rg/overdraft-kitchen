@@ -2,8 +2,8 @@
   "id": "sopa-de-albondigas",
   "name": "Sopa de Albóndigas",
   "summary": "Beef and rice meatballs simmered in a tomato broth with potatoes and carrots. One pot, no breadcrumbs.",
-  "totalCost": 14.14,
-  "costPerServing": 3.54,
+  "totalCost": 14.78,
+  "costPerServing": 3.70,
   "servings": 4,
   "prepTime": "20 min",
   "cookTime": "35 min",
@@ -60,7 +60,7 @@
     {
       "quantity": "900 mL",
       "name": "beef or chicken broth",
-      "costContribution": 1.69
+      "costContribution": 2.22
     },
     {
       "quantity": "2 (about 200 g)",
@@ -70,7 +70,7 @@
     {
       "quantity": "500 g",
       "name": "russet potatoes, cut into chunks",
-      "costContribution": 0.33
+      "costContribution": 0.44
     },
     {
       "quantity": "to taste",
@@ -102,16 +102,16 @@
     "notes": "The meatballs are bound with rice and egg, not breadcrumbs, so they're naturally gluten-free. Check the broth label."
   },
   "budgetNotes": [
-    "One of the pricier recipes here because of the beef: $7.60 of the $14.14.",
+    "One of the pricier recipes here because of the beef: $7.60 of the $14.78.",
     "The raw rice cooks inside the meatballs and gives them their soft texture. Don't use cooked rice.",
     "A zucchini ($0.66) is common in this soup but would take it to $14.80. Add it only if you already have one."
   ],
   "pricingMetadata": {
-    "updatedAt": "November 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Medium ground beef $19.00/kg (400 g = $7.60). Rice $0.25/100 g. Egg $0.33. Diced tomatoes $2.00. Broth $1.69/900 mL (Campbell's). Carrots ~$2.93/kg. Russets $0.66/kg. Onion $1.07. Garlic $0.08/clove. Spices estimated."
+    "notes": "Medium ground beef $19.00/kg (400 g = $7.60). Rice $0.25/100 g. Egg $0.33. Diced tomatoes $2.00. Broth $2.22/900 mL (Campbell's). Carrots ~$2.93/kg. Russets $0.88/kg. Onion $1.07. Garlic $0.08/clove. Spices estimated."
   }
 }

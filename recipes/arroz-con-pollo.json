@@ -2,8 +2,8 @@
   "id": "arroz-con-pollo",
   "name": "Arroz con Pollo",
   "summary": "Chicken thighs braised directly in seasoned rice and tomatoes until everything cooks together in one pot. A Latin staple that earns its place on any budget list.",
-  "totalCost": 14.05,
-  "costPerServing": 3.51,
+  "totalCost": 14.20,
+  "costPerServing": 3.55,
   "servings": 4,
   "prepTime": "15 min",
   "cookTime": "45 min",
@@ -33,7 +33,7 @@
     {
       "quantity": "250 mL",
       "name": "chicken broth or water",
-      "costContribution": 0.47
+      "costContribution": 0.62
     },
     {
       "quantity": "1 medium",
@@ -116,11 +116,11 @@
     "Leftovers reheat well with a splash of water to loosen the rice."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Prices verified at Ottawa No Frills, September 2026. Bone-in skin-on thighs $8.82/kg (club pack), 1kg = $8.82. Rice $0.25/100g. Diced tomatoes $2.00/796mL can. Chicken broth $1.69/900mL (250mL = $0.47). Onion $1.07 each."
+    "notes": "Prices verified at Ottawa No Frills, September 2026. Bone-in skin-on thighs $8.82/kg (club pack), 1kg = $8.82. Rice $0.25/100g. Diced tomatoes $2.00/796mL can. Chicken broth $2.22/900mL (250mL = $0.62). Onion $1.07 each."
   }
 }

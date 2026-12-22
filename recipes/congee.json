@@ -2,8 +2,8 @@
   "id": "congee",
   "name": "Congee",
   "summary": "Rice cooked slowly in broth until it breaks down into a thick, savoury porridge. One of the cheapest filling meals in existence, and popular on budget Reddit for exactly that reason.",
-  "totalCost": 5.66,
-  "costPerServing": 1.42,
+  "totalCost": 6.19,
+  "costPerServing": 1.55,
   "servings": 4,
   "prepTime": "5 min",
   "cookTime": "45 min",
@@ -24,7 +24,7 @@
     {
       "quantity": "1 carton (900 mL)",
       "name": "chicken or vegetable broth",
-      "costContribution": 1.69
+      "costContribution": 2.22
     },
     {
       "quantity": "1.2 L",
@@ -109,14 +109,14 @@
     "The egg is optional but adds 10g of protein and makes it substantially more filling. At current egg prices it adds about $0.33 per serving.",
     "A 1:7 rice-to-liquid ratio is the starting point. The longer you cook it, the softer and thicker it gets — adjust to taste.",
     "This is one of the most adaptable recipes on the site. Top it with anything: leftover meat, fried onions, pickled vegetables, canned fish.",
-    "Without the egg, this costs about $1.04 per serving."
+    "Without the egg, this costs about $1.22 per serving."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Prices verified at Ottawa No Frills, September 2026. Rice $0.25/100g from 2kg bag. Broth $1.69/900mL carton. Eggs $0.33 each from 12-count carton ($3.93). Soy sauce $0.51/100mL. Sesame oil $2.00/100mL. Green onions $1.99/bunch."
+    "notes": "Prices verified at Ottawa No Frills, September 2026. Rice $0.25/100g from 2kg bag. Broth $2.22/900mL carton. Eggs $0.33 each from 12-count carton ($3.93). Soy sauce $0.51/100mL. Sesame oil $2.00/100mL. Green onions $1.99/bunch."
   }
 }

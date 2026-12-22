@@ -2,8 +2,8 @@
   "id": "calabacitas",
   "name": "Calabacitas con Elote",
   "summary": "Zucchini, corn, and tomato cooked down with melted cheese, served with rice and pinto beans.",
-  "totalCost": 11.1,
-  "costPerServing": 2.77,
+  "totalCost": 11.22,
+  "costPerServing": 2.81,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "25 min",
@@ -24,7 +24,7 @@
     {
       "quantity": "1 can (341 mL)",
       "name": "corn kernels, drained",
-      "costContribution": 1.25
+      "costContribution": 1.37
     },
     {
       "quantity": "1 can (796 mL)",
@@ -107,11 +107,11 @@
     "Also good as a taco filling with corn tortillas."
   ],
   "pricingMetadata": {
-    "updatedAt": "November 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Zucchini $0.66 each (Walmart regular; estimate, whole item). Corn kernels $1.25/341 mL (No Name). Diced tomatoes $2.00. Pinto beans $1.50/540 mL. Cheddar $1.43/100 g (site estimate; stands in for queso fresco, which isn't reliably stocked). Onion $1.07 each (whole-item rule). Garlic $0.08/clove. Oil $0.42/100 mL. Rice $0.25/100 g. Spices estimated at ~$0.05/tsp."
+    "notes": "Zucchini $0.66 each (Walmart regular; estimate, whole item). Corn kernels $1.37/341 mL (No Name). Diced tomatoes $2.00. Pinto beans $1.50/540 mL. Cheddar $1.43/100 g (site estimate; stands in for queso fresco, which isn't reliably stocked). Onion $1.07 each (whole-item rule). Garlic $0.08/clove. Oil $0.42/100 mL. Rice $0.25/100 g. Spices estimated at ~$0.05/tsp."
   }
 }

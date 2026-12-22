@@ -2,8 +2,8 @@
   "id": "lemon-chicken-potatoes",
   "name": "Lemon Chicken and Potatoes",
   "summary": "Bone-in chicken thighs roasted over potatoes with garlic and lemon.",
-  "totalCost": 13.27,
-  "costPerServing": 3.32,
+  "totalCost": 13.94,
+  "costPerServing": 3.49,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "45 min",
@@ -23,7 +23,7 @@
     {
       "quantity": "900 g",
       "name": "russet potatoes, cut into chunks",
-      "costContribution": 0.59
+      "costContribution": 0.79
     },
     {
       "quantity": "1 medium",
@@ -33,7 +33,7 @@
     {
       "quantity": "1",
       "name": "lemon, juiced",
-      "costContribution": 0.5
+      "costContribution": 0.97
     },
     {
       "quantity": "4 cloves",
@@ -78,11 +78,11 @@
     "A cheap lemon or a splash of bottled lemon juice does the job."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa Walmart",
       "Ottawa No Frills"
     ],
-    "notes": "Prices verified at Ottawa No Frills, September 2026. Bone-in skin-on chicken thighs $8.82/kg (1.2kg = $10.58). Russet potatoes $0.66/kg (900g = $0.59). Onion $1.07 each. Garlic $0.08/clove. Oil $0.42/100mL. Lemon ~$0.50 (estimate)."
+    "notes": "Prices verified at Ottawa No Frills, September 2026. Bone-in skin-on chicken thighs $8.82/kg (1.2kg = $10.58). Russet potatoes $0.88/kg (900g = $0.79). Onion $1.07 each. Garlic $0.08/clove. Oil $0.42/100mL. Lemon $0.97 each (Walmart regular, December 2026)."
   }
 }

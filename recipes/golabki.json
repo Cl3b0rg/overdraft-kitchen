@@ -2,8 +2,8 @@
   "id": "golabki",
   "name": "Gołąbki (Cabbage Rolls)",
   "summary": "Cabbage leaves rolled around pork and rice and baked in tomato sauce. Twelve rolls, three per person.",
-  "totalCost": 11.37,
-  "costPerServing": 2.84,
+  "totalCost": 12.00,
+  "costPerServing": 3.00,
   "servings": 4,
   "prepTime": "35 min",
   "cookTime": "75 min",
@@ -26,7 +26,7 @@
     {
       "quantity": "450 g",
       "name": "lean ground pork",
-      "costContribution": 4.49
+      "costContribution": 4.97
     },
     {
       "quantity": "150 g",
@@ -71,7 +71,7 @@
     {
       "quantity": "250 mL",
       "name": "chicken broth",
-      "costContribution": 0.47
+      "costContribution": 0.62
     },
     {
       "quantity": "1 tsp",
@@ -108,16 +108,16 @@
     "notes": "Bound with rice and egg, no breadcrumbs, so naturally gluten-free. Check the broth label."
   },
   "budgetNotes": [
-    "Substitution: all-pork filling replaces the pork-and-beef mix many Polish families use, because ground pork ($9.98/kg) costs about half as much as beef. The taste changes slightly: all-pork rolls are a little milder and softer. To use the mix, swap half the pork for 225 g medium ground beef, which adds about $2.03.",
+    "Substitution: all-pork filling replaces the pork-and-beef mix many Polish families use, because ground pork ($11.04/kg) costs a lot less than beef. The taste changes slightly: all-pork rolls are a little milder and softer. To use the mix, swap half the pork for 225 g medium ground beef, which adds about $1.79.",
     "Pick the biggest, loosest cabbage head you can find. The leaves come off more easily.",
     "Gołąbki freeze very well, and many people think they're better reheated the next day. Serve with sour cream or mashed potatoes if you have them."
   ],
   "pricingMetadata": {
-    "updatedAt": "November 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Green cabbage $2.18/head (whole-item rule; a large head may cost more). Ground pork $4.49/450 g (Butcher's Choice lean). Rice $0.25/100 g. Onion $1.07. Garlic $0.08/clove. Egg $0.33. Butter $1.36/100 g. Crushed tomatoes $2.00. Broth $1.69/900 mL (Campbell's). Spices estimated."
+    "notes": "Green cabbage $2.18/head (whole-item rule; a large head may cost more). Ground pork $4.97/450 g (Maple Leaf lean, Walmart regular, December 2026). Rice $0.25/100 g. Onion $1.07. Garlic $0.08/clove. Egg $0.33. Butter $1.36/100 g. Crushed tomatoes $2.00. Broth $2.22/900 mL (Campbell's). Spices estimated."
   }
 }

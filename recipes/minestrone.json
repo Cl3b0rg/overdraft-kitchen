@@ -2,8 +2,8 @@
   "id": "minestrone",
   "name": "Minestrone",
   "summary": "A thick Italian vegetable soup with kidney beans, pasta, and canned tomatoes — uses whatever cheap vegetables are on hand.",
-  "totalCost": 9.57,
-  "costPerServing": 2.39,
+  "totalCost": 10.10,
+  "costPerServing": 2.53,
   "servings": 4,
   "prepTime": "15 min",
   "cookTime": "30 min",
@@ -55,7 +55,7 @@
     {
       "quantity": "1 can (900 mL)",
       "name": "chicken or vegetable broth",
-      "costContribution": 1.69
+      "costContribution": 2.22
     },
     {
       "quantity": "500 mL",
@@ -135,10 +135,10 @@
     "This freezes well before the pasta is added. Freeze the soup base, then cook fresh pasta when reheating."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills"
     ],
-    "notes": "Kidney beans $1.50. Diced tomatoes $2.00. Pasta $0.22/100g, 150g = $0.33. Carrots $2.93/kg, 200g = $0.59. Celery $2.99/bunch, 2 stalks ≈ $1.00. Onion $1.07. Cabbage $2.99/kg, 200g = $0.60. Broth $1.50. Garlic $0.08 × 4 = $0.32. Oil $0.06/tbsp × 2 = $0.12. Tomato paste $0.10 estimate. Spices $0.14."
+    "notes": "Kidney beans $1.50. Diced tomatoes $2.00. Pasta $0.22/100g, 150g = $0.33. Carrots $2.93/kg, 200g = $0.59. Celery $2.99/bunch, 2 stalks ≈ $1.00. Onion $1.07. Cabbage $2.99/kg, 200g = $0.60. Broth $2.22. Garlic $0.08 × 4 = $0.32. Oil $0.06/tbsp × 2 = $0.12. Tomato paste $0.10 estimate. Spices $0.14."
   }
 }

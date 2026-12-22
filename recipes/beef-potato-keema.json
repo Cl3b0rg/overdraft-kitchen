@@ -2,8 +2,8 @@
   "id": "beef-potato-keema",
   "name": "Beef and Potato Keema",
   "summary": "Spiced ground beef with potato and peas, served over rice. A cheap curry.",
-  "totalCost": 12.23,
-  "costPerServing": 3.06,
+  "totalCost": 12.34,
+  "costPerServing": 3.09,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "30 min",
@@ -22,7 +22,7 @@
     {
       "quantity": "500 g",
       "name": "russet potatoes, diced",
-      "costContribution": 0.33
+      "costContribution": 0.44
     },
     {
       "quantity": "200 g",
@@ -94,11 +94,11 @@
     "Make it hotter with a pinch of cayenne or chili flakes."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa Walmart",
       "Ottawa No Frills"
     ],
-    "notes": "Prices verified at Ottawa No Frills, September 2026. Medium ground beef $19.00/kg (350g = $6.65). Russet potatoes $0.66/kg (500g = $0.33). Frozen mixed vegetables $0.45/100g. Diced tomatoes $2.00/796mL can. Onion $1.07 each. Garlic $0.08/clove. Rice $0.25/100g. Oil $0.42/100mL. Curry powder estimated."
+    "notes": "Prices verified at Ottawa No Frills, September 2026. Medium ground beef $19.00/kg (350g = $6.65). Russet potatoes $0.88/kg (500g = $0.44). Frozen mixed vegetables $0.45/100g. Diced tomatoes $2.00/796mL can. Onion $1.07 each. Garlic $0.08/clove. Rice $0.25/100g. Oil $0.42/100mL. Curry powder estimated."
   }
 }

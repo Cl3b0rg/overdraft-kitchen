@@ -2,8 +2,8 @@
   "id": "hoppin-john",
   "name": "Hoppin' John",
   "summary": "Black-eyed peas cooked with smoked sausage, onion, and celery over rice. A Southern American staple that has been feeding people cheaply for a very long time.",
-  "totalCost": 9.34,
-  "costPerServing": 2.34,
+  "totalCost": 9.63,
+  "costPerServing": 2.41,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "30 min",
@@ -49,7 +49,7 @@
     {
       "quantity": "500 mL",
       "name": "chicken broth",
-      "costContribution": 0.94
+      "costContribution": 1.23
     },
     {
       "quantity": "1 tsp",
@@ -140,11 +140,11 @@
     "Traditionally served on New Year's Day in the American South for good luck. The cultural context doesn't lower the grocery bill, but it's a good reason to cook it."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Prices verified at Ottawa No Frills, September 2026. Black-eyed peas $1.50/540mL can. Rice $0.25/100g. Chicken broth $1.69/900mL (500mL = $0.83). Onion $1.07 each. Celery $2.99/bunch. Green onions $1.99/bunch (2 = approx. one-third bunch). Kielbasa at standard shelf price."
+    "notes": "Prices verified at Ottawa No Frills, September 2026. Black-eyed peas $1.50/540mL can. Rice $0.25/100g. Chicken broth $2.22/900mL (500mL = $1.23). Onion $1.07 each. Celery $2.99/bunch. Green onions $1.99/bunch (2 = approx. one-third bunch). Kielbasa at standard shelf price."
   }
 }

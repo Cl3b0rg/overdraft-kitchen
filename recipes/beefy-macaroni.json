@@ -2,8 +2,8 @@
   "id": "beefy-macaroni",
   "name": "Beefy Macaroni",
   "summary": "Ground beef, elbow macaroni, and canned tomatoes cooked together in one pot — a from-scratch version of boxed hamburger helper.",
-  "totalCost": 11.87,
-  "costPerServing": 2.97,
+  "totalCost": 12.16,
+  "costPerServing": 3.04,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "25 min",
@@ -44,7 +44,7 @@
     {
       "quantity": "500 mL",
       "name": "beef broth",
-      "costContribution": 0.94
+      "costContribution": 1.23
     },
     {
       "quantity": "1 tbsp",
@@ -120,10 +120,10 @@
     "No cheese is budgeted in this recipe. A handful of shredded cheddar stirred in at the end is good if you have it."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills"
     ],
-    "notes": "Ground beef $19/kg, 350g = $6.65. Macaroni $0.22/100g, 300g = $0.66. Diced tomatoes $2.00. Onion $1.07. Garlic $0.08 × 3 = $0.24. Broth $1.69/900mL, 500mL = $0.83. Tomato paste estimate $0.10. Spices/oil estimated $0.51."
+    "notes": "Ground beef $19/kg, 350g = $6.65. Macaroni $0.22/100g, 300g = $0.66. Diced tomatoes $2.00. Onion $1.07. Garlic $0.08 × 3 = $0.24. Broth $2.22/900mL, 500mL = $1.23 Tomato paste estimate $0.10. Spices/oil estimated $0.51."
   }
 }
