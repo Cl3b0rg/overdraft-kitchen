@@ -2,8 +2,8 @@
   "id": "potato-egg-hash",
   "name": "Potato and Egg Hash",
   "summary": "Diced potatoes pan-fried with onion, peppers, and eggs. Works for breakfast, lunch, or dinner.",
-  "totalCost": 5.72,
-  "costPerServing": 1.43,
+  "totalCost": 6.05,
+  "costPerServing": 1.51,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "30 min",
@@ -19,7 +19,7 @@
     {
       "quantity": "1.5 kg",
       "name": "Russet or yellow potatoes, diced into 1 cm cubes",
-      "costContribution": 0.99
+      "costContribution": 1.32
     },
     {
       "quantity": "8 large",
@@ -95,11 +95,11 @@
     "Add hot sauce, salsa, or sour cream if available. Shredded cheddar also works."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Prices verified at Ottawa No Frills, September 2026. Russet potatoes $0.88/kg from 10 lb bag ($1.99). Eggs $0.33 each from 12-count carton ($3.93). Onion $1.07 each."
+    "notes": "Prices verified at Ottawa No Frills, September 2026. Russet potatoes $0.88/kg from 10 lb bag ($3.99). Eggs $0.33 each from 12-count carton ($3.93). Onion $1.07 each."
   }
 }

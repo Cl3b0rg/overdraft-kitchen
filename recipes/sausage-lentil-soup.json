@@ -2,8 +2,8 @@
   "id": "sausage-lentil-soup",
   "name": "Sausage and Lentil Soup",
   "summary": "Sliced kielbasa, green lentils, and vegetables simmered in broth until thick and filling.",
-  "totalCost": 13.09,
-  "costPerServing": 3.27,
+  "totalCost": 13.62,
+  "costPerServing": 3.41,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "40 min",
@@ -49,7 +49,7 @@
     {
       "quantity": "1 can (900 mL)",
       "name": "chicken broth",
-      "costContribution": 1.69
+      "costContribution": 2.22
     },
     {
       "quantity": "500 mL",
@@ -104,15 +104,15 @@
     "notes": "Lentils, tomatoes, vegetables, and broth are gluten-free. Kielbasa/kolbassa may contain gluten fillers — check the label. Pillers brand contains no gluten ingredients but is not certified GF."
   },
   "budgetNotes": [
-    "Pillers kolbassa is $6.50 at the current sale price (regular $7.49). This recipe was priced at the sale price, which No Frills runs frequently. At regular price the total rises to $7.01, still well under $20.",
+    "Pillers kolbassa is $6.50 at the current sale price (regular $7.49). This recipe was priced at the sale price, which No Frills runs frequently. At regular price the total rises to about $14.60, still well under $20.",
     "Green lentils do not need soaking — rinse and add them dry. They cook in about 30 minutes in simmering broth.",
     "This freezes very well and the flavor improves overnight."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills"
     ],
-    "notes": "Pillers Kolbassa 375g = $6.50 (verified sale price, regularly $7.49). Green lentils PC Blue Menu $0.42/100g, 200g = $0.84. Diced tomatoes $2.00. Carrots $2.93/kg, 200g = $0.59. Onion $1.07. Garlic $0.08 × 3 = $0.24. Broth $1.50. Oil $0.06. Spices estimated $0.10."
+    "notes": "Pillers Kolbassa 375g = $6.50 (verified sale price, regularly $7.49). Green lentils PC Blue Menu $0.42/100g, 200g = $0.84. Diced tomatoes $2.00. Carrots $2.93/kg, 200g = $0.59. Onion $1.07. Garlic $0.08 × 3 = $0.24. Broth $2.22. Oil $0.06. Spices estimated $0.10."
   }
 }

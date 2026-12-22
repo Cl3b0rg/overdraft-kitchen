@@ -2,8 +2,8 @@
   "id": "greek-lemon-chicken-soup",
   "name": "Greek Lemon Chicken Soup",
   "summary": "A simplified avgolemono-style soup — chicken and rice in broth finished with beaten eggs and lemon juice for a silky, tangy texture.",
-  "totalCost": 11.52,
-  "costPerServing": 2.88,
+  "totalCost": 12.58,
+  "costPerServing": 3.15,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "35 min",
@@ -24,7 +24,7 @@
     {
       "quantity": "2 cans (900 mL total)",
       "name": "chicken broth",
-      "costContribution": 3.38
+      "costContribution": 4.44
     },
     {
       "quantity": "150 g",
@@ -111,10 +111,10 @@
     "A single lemon at $0.99 is enough for this recipe. The lemon flavor should be noticeable but not sharp."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills"
     ],
-    "notes": "Bone-in skin-on chicken thighs $8.82/kg, 500g = $4.41. Broth $1.50 × 2 = $3.00. Rice $0.25/100g, 150g = $0.38. Eggs $0.33 × 3 = $0.99. Lemon individual $0.99. Onion $1.07. Garlic $0.08 × 2 = $0.16. Oil $0.06. Bay leaf $0.03. Thyme $0.03. Salt/pepper $0.02."
+    "notes": "Bone-in skin-on chicken thighs $8.82/kg, 500g = $4.41. Broth $2.22 × 2 = $4.44. Rice $0.25/100g, 150g = $0.38. Eggs $0.33 × 3 = $0.99. Lemon individual $0.99. Onion $1.07. Garlic $0.08 × 2 = $0.16. Oil $0.06. Bay leaf $0.03. Thyme $0.03. Salt/pepper $0.02."
   }
 }

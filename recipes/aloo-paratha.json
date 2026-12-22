@@ -2,8 +2,8 @@
   "id": "aloo-paratha",
   "name": "Aloo Paratha",
   "summary": "Flatbreads stuffed with spiced mashed potato and pan-fried, served with butter and plain yogurt. Two per person.",
-  "totalCost": 4.76,
-  "costPerServing": 1.19,
+  "totalCost": 4.98,
+  "costPerServing": 1.25,
   "servings": 4,
   "prepTime": "30 min",
   "cookTime": "25 min",
@@ -24,7 +24,7 @@
     {
       "quantity": "1 kg",
       "name": "russet potatoes, peeled and quartered",
-      "costContribution": 0.66
+      "costContribution": 0.88
     },
     {
       "quantity": "1",
@@ -102,11 +102,11 @@
     "The filling must be fully cooled and fairly dry, or it will tear through the dough."
   ],
   "pricingMetadata": {
-    "updatedAt": "November 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Flour $0.10/100 g (No Name 10 kg). Russets $0.66/kg. Onion $1.07. Oil $0.42/100 mL. Butter $1.36/100 g. Plain yogurt $3.28/750 g (Khaas dahi, Walmart regular, November 2026; estimate, not in validated table). Spices estimated; garam masala $2.88/100 g (estimate)."
+    "notes": "Flour $0.10/100 g (No Name 10 kg). Russets $0.88/kg. Onion $1.07. Oil $0.42/100 mL. Butter $1.36/100 g. Plain yogurt $3.28/750 g (Khaas dahi, Walmart regular, November 2026; estimate, not in validated table). Spices estimated; garam masala $2.88/100 g (estimate)."
   }
 }

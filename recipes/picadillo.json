@@ -2,8 +2,8 @@
   "id": "picadillo",
   "name": "Picadillo",
   "summary": "Ground beef cooked with potatoes, carrots, and tomato, served over rice. Mexican home cooking that stretches a pound of beef.",
-  "totalCost": 13.75,
-  "costPerServing": 3.44,
+  "totalCost": 13.86,
+  "costPerServing": 3.47,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "30 min",
@@ -40,7 +40,7 @@
     {
       "quantity": "500 g",
       "name": "russet potatoes, cut into 1 cm cubes",
-      "costContribution": 0.33
+      "costContribution": 0.44
     },
     {
       "quantity": "2 (about 200 g)",
@@ -107,11 +107,11 @@
     "Also good as a filling for tacos or stuffed into baked potatoes."
   ],
   "pricingMetadata": {
-    "updatedAt": "November 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Medium ground beef $19.00/kg (450 g = $8.55). Russets $0.66/kg. Carrots $3.99/3 lb (~$2.93/kg). Diced tomatoes $2.00/796 mL. Onion $1.07 each (whole-item rule). Garlic $0.08/clove. Oil $0.42/100 mL. Rice $0.25/100 g. Spices estimated at ~$0.05/tsp."
+    "notes": "Medium ground beef $19.00/kg (450 g = $8.55). Russets $0.88/kg. Carrots $3.99/3 lb (~$2.93/kg). Diced tomatoes $2.00/796 mL. Onion $1.07 each (whole-item rule). Garlic $0.08/clove. Oil $0.42/100 mL. Rice $0.25/100 g. Spices estimated at ~$0.05/tsp."
   }
 }

@@ -2,8 +2,8 @@
   "id": "sopa-de-fideo",
   "name": "Sopa de Fideo",
   "summary": "Thin noodles toasted golden, then simmered in tomato broth with pinto beans. Mexican comfort soup.",
-  "totalCost": 10.91,
-  "costPerServing": 2.73,
+  "totalCost": 11.44,
+  "costPerServing": 2.86,
   "servings": 4,
   "prepTime": "5 min",
   "cookTime": "25 min",
@@ -45,7 +45,7 @@
     {
       "quantity": "900 mL",
       "name": "chicken or vegetable broth",
-      "costContribution": 1.69
+      "costContribution": 2.22
     },
     {
       "quantity": "2 cans (540 mL each)",
@@ -110,15 +110,15 @@
   "budgetNotes": [
     "Substitution: cheddar replaces queso fresco, which isn't reliably stocked at Ottawa chain stores. The taste changes: queso fresco is mild, milky and slightly salty, and crumbles without melting. Cheddar is sharper and melts into strings. If you find queso fresco or feta, crumble it on at the end instead.",
     "Toasting the noodles in oil is the step that makes this taste like fideo and not tomato pasta soup. Don't skip it.",
-    "Use vegetable broth and leave out the cheese for a vegan version, at about $9.50.",
+    "Use vegetable broth and leave out the cheese for a vegan version, at about $10.00.",
     "The noodles keep soaking up broth, so add water when reheating."
   ],
   "pricingMetadata": {
-    "updatedAt": "November 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Pasta $0.22/100 g (No Name). Pinto beans $1.50/540 mL (Great Value $1.48). Diced tomatoes $2.00. Broth $1.69/900 mL (Campbell's). Cheddar $1.43/100 g (site estimate; stands in for queso fresco, which isn't reliably stocked). Lime $0.77 each (Walmart regular; estimate, whole item). Onion $1.07 each (whole-item rule). Garlic $0.08/clove. Oil $0.42/100 mL. Rice $0.25/100 g. Spices estimated at ~$0.05/tsp."
+    "notes": "Pasta $0.22/100 g (No Name). Pinto beans $1.50/540 mL (Great Value $1.48). Diced tomatoes $2.00. Broth $2.22/900 mL (Campbell's). Cheddar $1.43/100 g (site estimate; stands in for queso fresco, which isn't reliably stocked). Lime $0.77 each (Walmart regular; estimate, whole item). Onion $1.07 each (whole-item rule). Garlic $0.08/clove. Oil $0.42/100 mL. Rice $0.25/100 g. Spices estimated at ~$0.05/tsp."
   }
 }

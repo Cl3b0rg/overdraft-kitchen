@@ -2,8 +2,8 @@
   "id": "chicken-tortilla-soup",
   "name": "Chicken Tortilla Soup",
   "summary": "Shredded chicken thighs with black beans, corn, and tomatoes in a spiced broth. A Tex-Mex staple that appears on virtually every budget meal-prep list.",
-  "totalCost": 12.51,
-  "costPerServing": 3.13,
+  "totalCost": 13.16,
+  "costPerServing": 3.29,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "35 min",
@@ -29,7 +29,7 @@
     {
       "quantity": "1 can (341 mL)",
       "name": "corn kernels, drained (or 250 g frozen)",
-      "costContribution": 1.25
+      "costContribution": 1.37
     },
     {
       "quantity": "1 can (796 mL)",
@@ -39,7 +39,7 @@
     {
       "quantity": "900 mL",
       "name": "chicken broth",
-      "costContribution": 1.69
+      "costContribution": 2.22
     },
     {
       "quantity": "1 medium",
@@ -110,16 +110,16 @@
   },
   "budgetNotes": [
     "Adding the chicken thighs whole and shredding after is not a style choice — the meat stays juicier and falls apart more easily than if you cube it first.",
-    "A 900 mL carton of chicken broth costs about $2.69 in 2026. It is the second-biggest cost after the chicken itself.",
+    "A 900 mL carton of chicken broth costs about $2.22 in 2026. It is the second-biggest cost after the chicken itself.",
     "The tortilla chips on top aren't decorative. They soften slightly in the hot soup and add body.",
     "This freezes well and tastes better the next day. Add toppings fresh."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa Walmart",
       "Ottawa No Frills"
     ],
-    "notes": "Prices verified at Ottawa No Frills, September 2026. Bone-in skin-on chicken thighs $8.82/kg (Butcher's Choice club pack). Black beans $1.50/540mL can. Corn $1.25/341mL can. Diced tomatoes $2.00/796mL can. Chicken broth $1.69/900mL carton. Onion $1.07 each. Garlic $0.08/clove. Tortilla chips estimated."
+    "notes": "Prices verified at Ottawa No Frills, September 2026. Bone-in skin-on chicken thighs $8.82/kg (Butcher's Choice club pack). Black beans $1.50/540mL can. Corn $1.37/341mL can. Diced tomatoes $2.00/796mL can. Chicken broth $2.22/900mL carton. Onion $1.07 each. Garlic $0.08/clove. Tortilla chips estimated."
   }
 }

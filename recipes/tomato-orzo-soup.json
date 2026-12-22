@@ -2,8 +2,8 @@
   "id": "tomato-orzo-soup",
   "name": "Tomato Orzo Soup",
   "summary": "A simple tomato broth soup with small pasta and cabbage, seasoned with Italian herbs.",
-  "totalCost": 10.02,
-  "costPerServing": 2.51,
+  "totalCost": 10.55,
+  "costPerServing": 2.64,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "25 min",
@@ -54,7 +54,7 @@
     {
       "quantity": "1 can (900 mL)",
       "name": "chicken or vegetable broth",
-      "costContribution": 1.69
+      "costContribution": 2.22
     },
     {
       "quantity": "2 tbsp",
@@ -121,13 +121,13 @@
   "budgetNotes": [
     "Two cans of tomatoes gives a richer base than one can plus water. This is where the flavor comes from — do not cut it to one can.",
     "Orzo looks like rice grains but is pasta. Any small pasta shape works: elbows, ditalini, or broken spaghetti.",
-    "At $2.50 per serving, this is still one of the cheaper recipes on the site. The beans add protein and make it filling enough to stand on its own."
+    "At $2.64 per serving, this is still one of the cheaper recipes on the site. The beans add protein and make it filling enough to stand on its own."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills"
     ],
-    "notes": "Diced tomatoes $2.00. Crushed tomatoes $2.00. Orzo/pasta $0.22/100g, 150g = $0.33. Onion $1.07. Garlic $0.08 × 4 = $0.32. Cabbage $2.99/kg, 250g = $0.75. Broth $1.50. Oil $0.06/tbsp × 2 = $0.12. Spices/sugar estimated $0.13."
+    "notes": "Diced tomatoes $2.00. Crushed tomatoes $2.00. Orzo/pasta $0.22/100g, 150g = $0.33. Onion $1.07. Garlic $0.08 × 4 = $0.32. Cabbage $2.99/kg, 250g = $0.75. Broth $2.22. Oil $0.06/tbsp × 2 = $0.12. Spices/sugar estimated $0.13."
   }
 }

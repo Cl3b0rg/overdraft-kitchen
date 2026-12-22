@@ -2,8 +2,8 @@
   "id": "kielbasa-sauerkraut-potato",
   "name": "Kielbasa, Sauerkraut, and Potato",
   "summary": "Sliced sausage and potatoes braised with sauerkraut and broth in a single pot — Eastern European weeknight food.",
-  "totalCost": 11.94,
-  "costPerServing": 2.98,
+  "totalCost": 12.36,
+  "costPerServing": 3.09,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "35 min",
@@ -22,7 +22,7 @@
     {
       "quantity": "600 g",
       "name": "russet potatoes, cut into 2 cm cubes",
-      "costContribution": 0.4
+      "costContribution": 0.53
     },
     {
       "quantity": "500 mL",
@@ -42,7 +42,7 @@
     {
       "quantity": "500 mL",
       "name": "chicken broth",
-      "costContribution": 0.94
+      "costContribution": 1.23
     },
     {
       "quantity": "250 mL",
@@ -106,10 +106,10 @@
     "The sodium count is high here because sauerkraut, sausage, and broth are all salty. Use water instead of broth if sodium is a concern."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills"
     ],
-    "notes": "Pillers kolbassa 375g = $6.50. Russet potatoes $0.88/kg, 600g = $0.26. Sauerkraut Polka/No Name 796mL = $4.29, 500mL used = $4.29 × (500/796) = $2.69. Onion $1.07. Garlic $0.08 × 2 = $0.16. Broth $1.69/900mL, 500mL = $0.83. Oil $0.06. Caraway/sugar/pepper estimated $0.11."
+    "notes": "Pillers kolbassa 375g = $6.50. Russet potatoes $0.88/kg, 600g = $0.53 Sauerkraut Polka/No Name 796mL = $4.29, 500mL used = $4.29 × (500/796) = $2.69. Onion $1.07. Garlic $0.08 × 2 = $0.16. Broth $2.22/900mL, 500mL = $1.23 Oil $0.06. Caraway/sugar/pepper estimated $0.11."
   }
 }

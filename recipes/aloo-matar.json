@@ -2,8 +2,8 @@
   "id": "aloo-matar",
   "name": "Aloo Matar",
   "summary": "Potatoes and peas in a cumin-spiced tomato gravy, served with rice. Cheap, vegan, and filling.",
-  "totalCost": 7.17,
-  "costPerServing": 1.79,
+  "totalCost": 7.39,
+  "costPerServing": 1.85,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "30 min",
@@ -71,7 +71,7 @@
     {
       "quantity": "1 kg",
       "name": "russet potatoes, peeled and cut into 2 cm cubes",
-      "costContribution": 0.66
+      "costContribution": 0.88
     },
     {
       "quantity": "400 g",
@@ -113,16 +113,16 @@
     "notes": "Potatoes, peas, tomatoes, rice, and spices are naturally gluten-free. Check the garam masala label for added flour."
   },
   "budgetNotes": [
-    "This is one of the cheapest dinners on the site at under $1.80 a serving.",
+    "This is one of the cheapest dinners on the site at under $1.90 a serving.",
     "Roti or chapati is the usual pairing. The Aloo Paratha dough (flour, water, salt) makes plain chapati for about $0.40.",
     "Add a drained can of chickpeas ($1.50) if you want more protein."
   ],
   "pricingMetadata": {
-    "updatedAt": "November 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Russets $2.99/10 lb bag ($0.66/kg). Frozen peas $3.37/750 g (Great Value, Walmart regular, November 2026; estimate). Diced tomatoes $2.00/796 mL. Onion $1.07 each (whole-item rule). Garlic $0.08/clove. Oil $0.42/100 mL (No Name). Rice $0.25/100 g (No Name 2 kg). Ginger estimated at $0.20/tbsp (site estimate). Ground spices estimated at ~$0.05/tsp; garam masala $2.88/100 g (Everest, Walmart regular, November 2026; estimate)."
+    "notes": "Russets $3.99/10 lb bag ($0.88/kg). Frozen peas $3.37/750 g (Great Value, Walmart regular, November 2026; estimate). Diced tomatoes $2.00/796 mL. Onion $1.07 each (whole-item rule). Garlic $0.08/clove. Oil $0.42/100 mL (No Name). Rice $0.25/100 g (No Name 2 kg). Ginger estimated at $0.20/tbsp (site estimate). Ground spices estimated at ~$0.05/tsp; garam masala $2.88/100 g (Everest, Walmart regular, November 2026; estimate)."
   }
 }

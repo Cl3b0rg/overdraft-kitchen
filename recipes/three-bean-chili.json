@@ -2,8 +2,8 @@
   "id": "three-bean-chili",
   "name": "Three-Bean Chili",
   "summary": "Three canned beans, tomatoes, and corn in a spiced chili. Vegan and freezer-friendly.",
-  "totalCost": 9.64,
-  "costPerServing": 2.41,
+  "totalCost": 9.76,
+  "costPerServing": 2.44,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "30 min",
@@ -38,7 +38,7 @@
     {
       "quantity": "1 can (341 mL)",
       "name": "corn kernels, drained",
-      "costContribution": 1.25
+      "costContribution": 1.37
     },
     {
       "quantity": "1 medium",
@@ -104,11 +104,11 @@
     "A spoon of rice or a slice of bread turns it into a bigger meal."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa Walmart",
       "Ottawa No Frills"
     ],
-    "notes": "Prices verified at Ottawa No Frills, September 2026. Beans/chickpeas $1.50/540mL can. Diced tomatoes $2.00/796mL can. Corn $1.25/341mL can. Onion $1.07 each. Garlic $0.08/clove. Tomato paste $1.00/156mL. Oil $0.42/100mL. Spices estimated."
+    "notes": "Prices verified at Ottawa No Frills, September 2026. Beans/chickpeas $1.50/540mL can. Diced tomatoes $2.00/796mL can. Corn $1.37/341mL can. Onion $1.07 each. Garlic $0.08/clove. Tomato paste $1.00/156mL. Oil $0.42/100mL. Spices estimated."
   }
 }

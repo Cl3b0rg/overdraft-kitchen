@@ -2,8 +2,8 @@
   "id": "black-bean-tacos",
   "name": "Black Bean Tacos",
   "summary": "Spiced black beans in corn tortillas with a quick tomato topping and shredded cabbage. Four tacos per serving.",
-  "totalCost": 12.24,
-  "costPerServing": 3.06,
+  "totalCost": 12.78,
+  "costPerServing": 3.20,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "15 min",
@@ -39,7 +39,7 @@
     {
       "quantity": "2",
       "name": "limes",
-      "costContribution": 1
+      "costContribution": 1.54
     },
     {
       "quantity": "1 medium",
@@ -108,7 +108,7 @@
     "Hot sauce or pickled jalapeños are cheap additions if you have them."
   ],
   "pricingMetadata": {
-    "updatedAt": "November 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart",

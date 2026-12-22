@@ -2,8 +2,8 @@
   "id": "pav-bhaji",
   "name": "Pav Bhaji",
   "summary": "Potatoes and mixed vegetables mashed into a buttery spiced tomato curry, eaten with toasted buttered rolls. Mumbai street food.",
-  "totalCost": 13.63,
-  "costPerServing": 3.41,
+  "totalCost": 13.80,
+  "costPerServing": 3.45,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "30 min",
@@ -18,7 +18,7 @@
     {
       "quantity": "750 g",
       "name": "russet potatoes, peeled and quartered",
-      "costContribution": 0.49
+      "costContribution": 0.66
     },
     {
       "quantity": "750 g bag",
@@ -105,7 +105,7 @@
       {
         "ingredient": "dinner rolls (12)",
         "substitute": "300 g rice, cooked, with the bhaji spooned over it",
-        "costNote": "Rice costs $0.75 instead of $3.97, bringing the total to about $10.40"
+        "costNote": "Rice costs $0.75 instead of $3.97, bringing the total to about $10.60"
       }
     ],
     "notes": "The bhaji itself is naturally gluten-free. The rolls are the only source of gluten."
@@ -116,11 +116,11 @@
     "The bhaji freezes well. The rolls don't."
   ],
   "pricingMetadata": {
-    "updatedAt": "November 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Russets $0.66/kg. Frozen mixed vegetables $3.37/750 g (Great Value). Butter $1.36/100 g (No Name). Diced tomatoes $2.00. Onion $1.07. Garlic $0.08/clove. Dinner rolls $3.97/12 (Your Fresh Market, Walmart regular, November 2026; estimate). Lemon $0.97 each (Walmart, estimate). Spices estimated; garam masala $2.88/100 g (estimate)."
+    "notes": "Russets $0.88/kg. Frozen mixed vegetables $3.37/750 g (Great Value). Butter $1.36/100 g (No Name). Diced tomatoes $2.00. Onion $1.07. Garlic $0.08/clove. Dinner rolls $3.97/12 (Your Fresh Market, Walmart regular, November 2026; estimate). Lemon $0.97 each (Walmart, estimate). Spices estimated; garam masala $2.88/100 g (estimate)."
   }
 }

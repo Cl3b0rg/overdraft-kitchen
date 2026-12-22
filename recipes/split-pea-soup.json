@@ -2,8 +2,8 @@
   "id": "split-pea-soup",
   "name": "Split Pea Soup",
   "summary": "A thick, filling green split pea soup with carrots and celery. High in protein and fiber, very low cost.",
-  "totalCost": 6.13,
-  "costPerServing": 1.53,
+  "totalCost": 6.66,
+  "costPerServing": 1.67,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "50 min",
@@ -45,7 +45,7 @@
     {
       "quantity": "900 mL",
       "name": "vegetable broth",
-      "costContribution": 1.69
+      "costContribution": 2.22
     },
     {
       "quantity": "500 mL",
@@ -110,11 +110,11 @@
     "Freezes very well. Portion into containers and freeze for up to 3 months."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Prices verified at Ottawa No Frills, September 2026. Green split peas priced at $0.42/100g (green lentil rate from 900g bag). Broth $1.69/900mL carton. Onion $1.07 each. Carrots $2.93/kg. Celery $2.99/bunch."
+    "notes": "Prices verified at Ottawa No Frills, September 2026. Green split peas priced at $0.42/100g (green lentil rate from 900g bag). Broth $2.22/900mL carton. Onion $1.07 each. Carrots $2.93/kg. Celery $2.99/bunch."
   }
 }

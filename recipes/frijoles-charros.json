@@ -2,8 +2,8 @@
   "id": "frijoles-charros",
   "name": "Frijoles Charros",
   "summary": "Pinto beans simmered with bacon, onion, and tomato into a smoky stew, served over rice.",
-  "totalCost": 11.77,
-  "costPerServing": 2.94,
+  "totalCost": 12.06,
+  "costPerServing": 3.02,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "35 min",
@@ -45,7 +45,7 @@
     {
       "quantity": "500 mL",
       "name": "chicken broth",
-      "costContribution": 0.94
+      "costContribution": 1.23
     },
     {
       "quantity": "1 tsp",
@@ -102,11 +102,11 @@
     "Even better the next day."
   ],
   "pricingMetadata": {
-    "updatedAt": "November 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Bacon $3.97/375 g pack (Great Value, Walmart regular; estimate, pack size assumed). Pinto beans $1.50/540 mL. Diced tomatoes $2.00. Broth $1.69/900 mL. Onion $1.07 each (whole-item rule). Garlic $0.08/clove. Oil $0.42/100 mL. Rice $0.25/100 g. Spices estimated at ~$0.05/tsp."
+    "notes": "Bacon $3.97/375 g pack (Great Value, Walmart regular; estimate, pack size assumed). Pinto beans $1.50/540 mL. Diced tomatoes $2.00. Broth $2.22/900 mL. Onion $1.07 each (whole-item rule). Garlic $0.08/clove. Oil $0.42/100 mL. Rice $0.25/100 g. Spices estimated at ~$0.05/tsp."
   }
 }

@@ -2,8 +2,8 @@
   "id": "chickpea-spinach-stew",
   "name": "Chickpea and Spinach Stew",
   "summary": "A Spanish-style stew with chickpeas, frozen spinach, and smoked tomato broth over rice. Very filling, very cheap.",
-  "totalCost": 11.01,
-  "costPerServing": 2.75,
+  "totalCost": 11.16,
+  "costPerServing": 2.79,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "30 min",
@@ -65,7 +65,7 @@
     {
       "quantity": "250 mL",
       "name": "vegetable broth or water",
-      "costContribution": 0.47
+      "costContribution": 0.62
     },
     {
       "quantity": "1 tbsp",
@@ -107,16 +107,16 @@
   },
   "budgetNotes": [
     "Frozen spinach is much cheaper per kilogram than fresh and works better in stews.",
-    "Drop to 2 cans of chickpeas to reduce cost to about $9.00 — calories per serving will drop to approximately 455.",
+    "Drop to 2 cans of chickpeas to reduce cost to about $9.65 — calories per serving will drop to approximately 455.",
     "A can of white beans can substitute for one can of chickpeas if cheaper that week.",
     "A squeeze of lemon over each serving adds brightness cheaply."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Prices verified at Ottawa No Frills, September 2026. Chickpeas $1.50/540mL can. Diced tomatoes $2.00/796mL can. Chicken broth $1.69/900mL; 250mL = $0.47. Onion $1.07 each. Frozen spinach estimated from store-brand 400g bag."
+    "notes": "Prices verified at Ottawa No Frills, September 2026. Chickpeas $1.50/540mL can. Diced tomatoes $2.00/796mL can. Chicken broth $2.22/900mL; 250mL = $0.62 Onion $1.07 each. Frozen spinach estimated from store-brand 400g bag."
   }
 }

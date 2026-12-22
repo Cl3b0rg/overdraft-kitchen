@@ -2,8 +2,8 @@
   "id": "tuna-rice-bowl",
   "name": "Tuna Rice Bowl",
   "summary": "Canned tuna, rice, and corn in a soy dressing. A no-cook-protein pantry bowl.",
-  "totalCost": 6.79,
-  "costPerServing": 1.7,
+  "totalCost": 6.91,
+  "costPerServing": 1.73,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "15 min",
@@ -15,7 +15,7 @@
   "ingredients": [
     { "quantity": "2 cans (170 g each)", "name": "flaked light tuna, drained", "costContribution": 3 },
     { "quantity": "300 g", "name": "dry long-grain white rice", "costContribution": 0.75 },
-    { "quantity": "1 can (341 mL)", "name": "corn kernels, drained", "costContribution": 1.25 },
+    { "quantity": "1 can (341 mL)", "name": "corn kernels, drained", "costContribution": 1.37 },
     { "quantity": "200 g", "name": "frozen mixed vegetables", "costContribution": 0.9 },
     { "quantity": "3 tbsp", "name": "soy sauce", "costContribution": 0.23 },
     { "quantity": "1 tbsp", "name": "vegetable oil", "costContribution": 0.06 },
@@ -49,16 +49,16 @@
     "notes": "Tuna, rice, corn, and vegetables are naturally gluten-free — use tamari in place of soy sauce and check that the tuna is packed in water or oil, not broth."
   },
   "budgetNotes": [
-    "Two cans of tuna carry the protein for four bowls at well under $2 total.",
+    "Two cans of tuna carry the protein for four bowls for about $3 total.",
     "A spoon of mayo instead of the soy dressing makes it more of a tuna-salad bowl.",
     "Works cold as a packed lunch — keep the dressing separate until you eat."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa Walmart",
       "Ottawa No Frills"
     ],
-    "notes": "Prices verified at Ottawa No Frills, September 2026. Flaked light tuna ~$1.50/170g can (estimate, not in validated table). Rice $0.25/100g from 2kg bag ($5.00). Corn $1.25/341mL can. Frozen mixed vegetables $0.45/100g. Soy sauce $0.51/100mL. Green onions ~$0.25/stalk. Oil $0.42/100mL. Sesame oil estimated."
+    "notes": "Prices verified at Ottawa No Frills, September 2026. Flaked light tuna ~$1.50/170g can (estimate, not in validated table). Rice $0.25/100g from 2kg bag ($5.00). Corn $1.37/341mL can. Frozen mixed vegetables $0.45/100g. Soy sauce $0.51/100mL. Green onions ~$0.25/stalk. Oil $0.42/100mL. Sesame oil estimated."
   }
 }

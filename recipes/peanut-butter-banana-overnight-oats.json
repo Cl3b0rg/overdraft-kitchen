@@ -2,8 +2,8 @@
   "id": "peanut-butter-banana-overnight-oats",
   "name": "Peanut Butter Banana Overnight Oats",
   "summary": "Oats soaked overnight with peanut butter, banana, and milk. No cooking.",
-  "totalCost": 3.59,
-  "costPerServing": 0.9,
+  "totalCost": 3.68,
+  "costPerServing": 0.92,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "0 min",
@@ -17,7 +17,7 @@
     { "quantity": "320 g", "name": "rolled oats", "costContribution": 0.9 },
     { "quantity": "4 tbsp", "name": "smooth peanut butter", "costContribution": 0.28 },
     { "quantity": "4", "name": "bananas, mashed or sliced", "costContribution": 1 },
-    { "quantity": "800 mL", "name": "2% milk", "costContribution": 1.2 },
+    { "quantity": "800 mL", "name": "2% milk", "costContribution": 1.29 },
     { "quantity": "2 tbsp", "name": "table syrup or honey", "costContribution": 0.18 },
     { "quantity": "0.5 tsp", "name": "ground cinnamon", "costContribution": 0.03 }
   ],
@@ -48,11 +48,11 @@
     "Water or the cheapest milk both work if you are stretching the budget."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa Walmart",
       "Ottawa No Frills"
     ],
-    "notes": "Prices verified at Ottawa No Frills, September 2026. Rolled oats $0.28/100g from 1kg bag ($2.77). Peanut butter $0.43/100g (4 tbsp ~64g). Bananas ~$0.25 each. Milk $0.15/100mL from 4L jug ($5.98). Table syrup ~$0.60/100mL. Cinnamon estimated."
+    "notes": "Prices verified at Ottawa No Frills, September 2026. Rolled oats $0.28/100g from 1kg bag ($2.77). Peanut butter $0.43/100g (4 tbsp ~64g). Bananas ~$0.25 each. Milk $0.16/100mL from 4L jug ($6.44). Table syrup ~$0.60/100mL. Cinnamon estimated."
   }
 }

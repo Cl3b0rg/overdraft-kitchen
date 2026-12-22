@@ -2,8 +2,8 @@
   "id": "kotlet-schabowy",
   "name": "Kotlet Schabowy (Breaded Pork Cutlets)",
   "summary": "Classic Polish breaded pork cutlets — floured, egged, and breaded then fried — served with mashed potatoes and a simple grated carrot salad.",
-  "totalCost": 10.95,
-  "costPerServing": 2.74,
+  "totalCost": 11.17,
+  "costPerServing": 2.79,
   "servings": 4,
   "prepTime": "25 min",
   "cookTime": "30 min",
@@ -42,7 +42,7 @@
     {
       "quantity": "1 kg",
       "name": "russet potatoes, peeled and cubed",
-      "costContribution": 0.66
+      "costContribution": 0.88
     },
     {
       "quantity": "2 tbsp",
@@ -114,12 +114,12 @@
   },
   "budgetNotes": [
     "Pork loin chops are currently $16.53/kg at No Frills — over the $14/kg cost threshold. This recipe uses ground pork (club pack, $10.56/kg) formed into patties, which replicates the breaded cutlet format at lower cost. Ground pork patties cook through more reliably than a thin chop.",
-    "If pork loin chops drop below $14/kg: pound 4 thin loin chops (150g each) between plastic wrap to about 0.75 cm thickness, then bread and fry as written. Total cost with chops would be approximately $14.80.",
+    "If pork loin chops drop below $14/kg: pound 4 thin loin chops (150g each) between plastic wrap to about 0.75 cm thickness, then bread and fry as written. Total cost with chops would be approximately $15.00.",
     "Breadcrumbs: the cheapest option is 4C Plain Bread Crumbs at $3.99/425g = $0.94/100g. 100g used = $0.94.",
     "The carrot salad (surówka) is traditional. It costs under $1 and adds texture and acidity that cuts through the fried breading."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills"
     ],

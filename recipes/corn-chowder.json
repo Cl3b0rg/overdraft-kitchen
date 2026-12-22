@@ -2,8 +2,8 @@
   "id": "corn-chowder",
   "name": "Corn Chowder",
   "summary": "Thick, creamy corn and potato soup with bacon. Uses canned and frozen corn to keep costs down and make it a year-round option.",
-  "totalCost": 9.07,
-  "costPerServing": 2.27,
+  "totalCost": 10.06,
+  "costPerServing": 2.52,
   "servings": 4,
   "prepTime": "15 min",
   "cookTime": "35 min",
@@ -18,17 +18,17 @@
     {
       "quantity": "1 can (341 mL)",
       "name": "corn kernels, drained",
-      "costContribution": 1.25
+      "costContribution": 1.37
     },
     {
       "quantity": "250 g",
       "name": "frozen corn",
-      "costContribution": 0.65
+      "costContribution": 1.13
     },
     {
       "quantity": "3 medium",
       "name": "potatoes (~450 g), peeled and diced small",
-      "costContribution": 0.3
+      "costContribution": 0.40
     },
     {
       "quantity": "100 g",
@@ -48,7 +48,7 @@
     {
       "quantity": "500 mL",
       "name": "chicken or vegetable broth",
-      "costContribution": 0.94
+      "costContribution": 1.23
     },
     {
       "quantity": "400 mL",
@@ -167,11 +167,11 @@
     "This thickens considerably as it cools. Add a splash of milk when reheating."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Prices verified at Ottawa No Frills, September 2026. Corn 341mL can $1.25. Russet potatoes $0.88/kg. Broth $1.69/900mL (500mL = $0.94). Milk $0.15/100mL (4L jug $5.98), 400mL = $0.60. Butter $1.36/100g (2 tbsp ≈ 28g = $0.38). Onion $1.07 each. Green onions $1.99/bunch. Bacon estimated from standard shelf price."
+    "notes": "Prices verified at Ottawa No Frills, September 2026. Corn 341mL can $1.37. Russet potatoes $0.88/kg. Broth $2.22/900mL (500mL = $1.23). Milk $0.15/100mL (4L jug $5.98), 400mL = $0.60. Butter $1.36/100g (2 tbsp ≈ 28g = $0.38). Onion $1.07 each. Green onions $1.99/bunch. Bacon estimated from standard shelf price."
   }
 }

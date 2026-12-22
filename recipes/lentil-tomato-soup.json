@@ -2,8 +2,8 @@
   "id": "lentil-tomato-soup",
   "name": "Lentil Tomato Soup",
   "summary": "A thick, spiced red lentil soup with tomato and vegetables. Cheap, high in protein and fiber, and freezes well.",
-  "totalCost": 10.63,
-  "costPerServing": 2.66,
+  "totalCost": 11.68,
+  "costPerServing": 2.92,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "35 min",
@@ -49,7 +49,7 @@
     {
       "quantity": "900 mL",
       "name": "vegetable broth (1 carton or cubes)",
-      "costContribution": 1.69
+      "costContribution": 2.22
     },
     {
       "quantity": "1.5 tsp",
@@ -79,7 +79,7 @@
     {
       "quantity": "1",
       "name": "lemon (juice only)",
-      "costContribution": 0.45
+      "costContribution": 0.97
     },
     {
       "quantity": "to taste",
@@ -121,11 +121,11 @@
     "Stir in a handful of frozen spinach in the last 5 minutes for added nutrition at low cost."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Prices verified at Ottawa No Frills, September 2026. Red lentils at $0.42/100g from 900g bag. Vegetable broth carton $1.50. Diced tomatoes $2.00/can. Onion $1.07 each. Celery $2.99/bunch (2 stalks = half bunch). Carrots $2.93/kg."
+    "notes": "Prices verified at Ottawa No Frills, September 2026. Red lentils at $0.42/100g from 900g bag. Vegetable broth carton $2.22. Diced tomatoes $2.00/can. Onion $1.07 each. Celery $2.99/bunch (2 stalks = half bunch). Carrots $2.93/kg."
   }
 }

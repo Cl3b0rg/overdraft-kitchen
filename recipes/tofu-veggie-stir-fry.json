@@ -1,9 +1,9 @@
 {
   "id": "tofu-veggie-stir-fry",
   "name": "Tofu and Vegetable Stir-Fry",
-  "summary": "Crispy pan-fried tofu with frozen vegetables and a peanut-soy sauce over rice. Fully vegan and under $6.",
-  "totalCost": 5.9,
-  "costPerServing": 1.48,
+  "summary": "Crispy pan-fried tofu with frozen vegetables and a peanut-soy sauce over rice. Fully vegan and under $7.",
+  "totalCost": 6.38,
+  "costPerServing": 1.60,
   "servings": 4,
   "prepTime": "15 min",
   "cookTime": "25 min",
@@ -29,7 +29,7 @@
     {
       "quantity": "250 g",
       "name": "frozen mixed vegetables",
-      "costContribution": 0.65
+      "costContribution": 1.13
     },
     {
       "quantity": "3 tbsp",
@@ -116,7 +116,7 @@
     "The peanut sauce can be made spicier with sriracha or milder by adding a teaspoon of sugar."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"

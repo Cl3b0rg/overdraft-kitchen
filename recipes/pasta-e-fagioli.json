@@ -2,8 +2,8 @@
   "id": "pasta-e-fagioli",
   "name": "Pasta and Bean Soup",
   "summary": "A thick Italian-style soup with two kinds of beans, pasta, and tomatoes. Very filling and cheap.",
-  "totalCost": 10.01,
-  "costPerServing": 2.5,
+  "totalCost": 10.54,
+  "costPerServing": 2.64,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "30 min",
@@ -59,7 +59,7 @@
     {
       "quantity": "900 mL",
       "name": "vegetable or chicken broth",
-      "costContribution": 1.69
+      "costContribution": 2.22
     },
     {
       "quantity": "1.5 tsp",
@@ -115,11 +115,11 @@
     "Leftovers will thicken overnight as the pasta continues to absorb liquid. Add water when reheating."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Prices verified at Ottawa No Frills, September 2026. Pasta $0.22/100g from 900g bag ($2.00). Broth $1.69/900mL carton. Beans $1.50/540mL can. Diced tomatoes $2.00/796mL can. Onion $1.07 each. Carrots $2.93/kg. Celery $2.99/bunch."
+    "notes": "Prices verified at Ottawa No Frills, September 2026. Pasta $0.22/100g from 900g bag ($2.00). Broth $2.22/900mL carton. Beans $1.50/540mL can. Diced tomatoes $2.00/796mL can. Onion $1.07 each. Carrots $2.93/kg. Celery $2.99/bunch."
   }
 }

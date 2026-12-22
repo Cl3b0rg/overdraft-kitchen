@@ -2,8 +2,8 @@
   "id": "mushroom-barley-soup",
   "name": "Mushroom and Barley Soup",
   "summary": "Cremini mushrooms, pearl barley, and root vegetables simmered in broth until the barley makes it thick and savory.",
-  "totalCost": 12.66,
-  "costPerServing": 3.17,
+  "totalCost": 13.72,
+  "costPerServing": 3.43,
   "servings": 4,
   "prepTime": "15 min",
   "cookTime": "50 min",
@@ -29,7 +29,7 @@
     {
       "quantity": "2 cans (900 mL total)",
       "name": "beef or chicken broth",
-      "costContribution": 3.38
+      "costContribution": 4.44
     },
     {
       "quantity": "2 medium",
@@ -119,10 +119,10 @@
     "This soup is better the next day. The barley keeps absorbing liquid; add water when reheating."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills"
     ],
-    "notes": "Cremini mushrooms PC 454g = $4.99. Pearl barley PC Blue Menu $2.50/450g = $0.56/100g, 150g = $0.84. Broth $1.50 × 2 = $3.00. Carrots $2.93/kg, 200g = $0.59. Celery 2 stalks ≈ $1.00. Onion $1.07. Garlic $0.08 × 3 = $0.24. Soy sauce $0.51/100mL, 1 tbsp = 15mL = $0.08. Oil $0.06/tbsp × 2 = $0.12. Thyme $0.05. Salt/pepper $0.02."
+    "notes": "Cremini mushrooms PC 454g = $4.99. Pearl barley PC Blue Menu $2.50/450g = $0.56/100g, 150g = $0.84. Broth $2.22 × 2 = $4.44. Carrots $2.93/kg, 200g = $0.59. Celery 2 stalks ≈ $1.00. Onion $1.07. Garlic $0.08 × 3 = $0.24. Soy sauce $0.51/100mL, 1 tbsp = 15mL = $0.08. Oil $0.06/tbsp × 2 = $0.12. Thyme $0.05. Salt/pepper $0.02."
   }
 }

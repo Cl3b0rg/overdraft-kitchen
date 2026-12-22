@@ -2,8 +2,8 @@
   "id": "hamburger-gravy-mashed-potatoes",
   "name": "Hamburger Gravy over Mashed Potatoes",
   "summary": "Ground beef in onion gravy, spooned over mashed potatoes with peas. Diner food at home.",
-  "totalCost": 13.75,
-  "costPerServing": 3.44,
+  "totalCost": 14.01,
+  "costPerServing": 3.50,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "25 min",
@@ -24,7 +24,7 @@
     {
       "quantity": "1.5 kg",
       "name": "russet potatoes, peeled and quartered",
-      "costContribution": 0.99
+      "costContribution": 1.32
     },
     {
       "quantity": "1",
@@ -39,7 +39,7 @@
     {
       "quantity": "500 mL",
       "name": "beef broth",
-      "costContribution": 0.94
+      "costContribution": 1.23
     },
     {
       "quantity": "1 tsp",
@@ -49,7 +49,7 @@
     {
       "quantity": "2 tbsp (28 g)",
       "name": "butter, for the potatoes",
-      "costContribution": 0.38
+      "costContribution": 0.02
     },
     {
       "quantity": "125 mL",
@@ -102,16 +102,16 @@
     "notes": "Beef, potatoes, peas, and most ready-to-use beef broths are gluten-free. Check the broth label."
   },
   "budgetNotes": [
-    "This is one of the pricier recipes here because of the beef. It is the main cost, at $8.55 of the $13.75.",
+    "This is one of the pricier recipes here because of the beef. It is the main cost, at $8.55 of the $14.01.",
     "Stretch it with a can of drained lentils stirred into the gravy ($1.50) if you are feeding more than four.",
     "Leftover gravy goes well on rice or toast."
   ],
   "pricingMetadata": {
-    "updatedAt": "November 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills",
       "Ottawa Walmart"
     ],
-    "notes": "Medium ground beef $19.00/kg (Butcher's Choice 450 g, $8.50; 450 g = $8.55). Russets $0.66/kg. Onion $1.07 each. Beef broth $1.69/900 mL (Campbell's). Butter $1.36/100 g. Milk $2.74/L. Frozen peas $3.37/750 g (Great Value, Walmart regular, November 2026; estimate). Worcestershire estimated."
+    "notes": "Medium ground beef $19.00/kg (Butcher's Choice 450 g, $8.50; 450 g = $8.55). Russets $0.88/kg. Onion $1.07 each. Beef broth $2.22/900 mL (Campbell's). Butter $1.36/100 g. Milk $2.74/L. Frozen peas $3.37/750 g (Great Value, Walmart regular, November 2026; estimate). Worcestershire estimated."
   }
 }

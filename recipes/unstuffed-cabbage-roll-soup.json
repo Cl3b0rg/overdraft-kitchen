@@ -2,8 +2,8 @@
   "id": "unstuffed-cabbage-roll-soup",
   "name": "Unstuffed Cabbage Roll Soup",
   "summary": "All the ingredients of a cabbage roll — ground beef, rice, cabbage, tomatoes — cooked together in one pot without the rolling. Popular on Reddit as a lazy version of a classic.",
-  "totalCost": 14.35,
-  "costPerServing": 3.59,
+  "totalCost": 14.64,
+  "costPerServing": 3.66,
   "servings": 4,
   "prepTime": "15 min",
   "cookTime": "35 min",
@@ -45,7 +45,7 @@
     {
       "quantity": "500 mL",
       "name": "beef or chicken broth",
-      "costContribution": 0.94
+      "costContribution": 1.23
     },
     {
       "quantity": "1 medium",
@@ -118,11 +118,11 @@
     "Ground beef at $20/kg is the main cost driver. The rice and cabbage make 350 g stretch across four full servings."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa Walmart",
       "Ottawa No Frills"
     ],
-    "notes": "Prices verified September 2026. Lean ground beef $20.00/kg. Cabbage $0.99/lb (~$2.18/kg); priced as full head per whole-item rule. Diced tomatoes $2.00/796mL. Tomato paste ~$1.00/156mL can. Rice $0.25/100g. Broth $1.69/900mL. Onion $1.07 each. Garlic $0.08/clove."
+    "notes": "Prices verified September 2026. Lean ground beef $20.00/kg. Cabbage $0.99/lb (~$2.18/kg); priced as full head per whole-item rule. Diced tomatoes $2.00/796mL. Tomato paste ~$1.00/156mL can. Rice $0.25/100g. Broth $2.22/900mL. Onion $1.07 each. Garlic $0.08/clove."
   }
 }

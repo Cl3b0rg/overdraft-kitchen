@@ -2,8 +2,8 @@
   "id": "one-pot-sausage-pasta",
   "name": "One-Pot Sausage Pasta",
   "summary": "Sliced kielbasa and pasta cooked together in a tomato-broth sauce, all in one pot with nothing drained.",
-  "totalCost": 12.52,
-  "costPerServing": 3.13,
+  "totalCost": 13.05,
+  "costPerServing": 3.26,
   "servings": 4,
   "prepTime": "10 min",
   "cookTime": "25 min",
@@ -43,7 +43,7 @@
     {
       "quantity": "1 can (900 mL)",
       "name": "chicken broth",
-      "costContribution": 1.69
+      "costContribution": 2.22
     },
     {
       "quantity": "1 tbsp",
@@ -114,10 +114,10 @@
     "Leftovers firm up overnight. Add a splash of broth or water when reheating on the stove."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa No Frills"
     ],
-    "notes": "Pillers kolbassa 375g = $6.50 (verified sale price). Pasta $0.22/100g, 300g = $0.66. Diced tomatoes $2.00. Onion $1.07. Garlic $0.08 × 4 = $0.32. Broth $1.50. Tomato paste $0.10. Oil $0.06. Spices estimated $0.12."
+    "notes": "Pillers kolbassa 375g = $6.50 (verified sale price). Pasta $0.22/100g, 300g = $0.66. Diced tomatoes $2.00. Onion $1.07. Garlic $0.08 × 4 = $0.32. Broth $2.22. Tomato paste $0.10. Oil $0.06. Spices estimated $0.12."
   }
 }

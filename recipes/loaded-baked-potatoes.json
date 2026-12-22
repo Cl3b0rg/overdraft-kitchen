@@ -2,8 +2,8 @@
   "id": "loaded-baked-potatoes",
   "name": "Loaded Baked Potatoes",
   "summary": "Baked potatoes stuffed with cheddar, black beans, and green onion.",
-  "totalCost": 5.24,
-  "costPerServing": 1.31,
+  "totalCost": 5.46,
+  "costPerServing": 1.37,
   "servings": 4,
   "prepTime": "5 min",
   "cookTime": "60 min",
@@ -17,7 +17,7 @@
     {
       "quantity": "4 large (about 1 kg)",
       "name": "russet potatoes",
-      "costContribution": 0.66
+      "costContribution": 0.88
     },
     {
       "quantity": "150 g",
@@ -72,11 +72,11 @@
     "A spoon of plain yogurt stands in for sour cream."
   ],
   "pricingMetadata": {
-    "updatedAt": "September 2026",
+    "updatedAt": "December 2026",
     "sources": [
       "Ottawa Walmart",
       "Ottawa No Frills"
     ],
-    "notes": "Prices verified at Ottawa No Frills, September 2026. Russet potatoes $0.66/kg (1kg = $0.66). Cheddar $1.43/100g (150g = $2.15). Black beans $1.50/540mL can. Green onions ~$0.25/stalk. Butter $1.36/100g (2 tbsp ~28g = $0.38)."
+    "notes": "Prices verified at Ottawa No Frills, September 2026. Russet potatoes $0.88/kg (1kg = $0.88). Cheddar $1.43/100g (150g = $2.15). Black beans $1.50/540mL can. Green onions ~$0.25/stalk. Butter $1.36/100g (2 tbsp ~28g = $0.38)."
   }
 }
