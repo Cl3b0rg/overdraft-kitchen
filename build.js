@@ -45,7 +45,7 @@ function validate(recipe) {
   if (!SAFE_ID.test(recipe.id ?? '')) {
     throw new Error(`Invalid recipe id ${JSON.stringify(recipe.id)}: must be kebab-case [a-z0-9-]`);
   }
-  if (recipe.totalCost > 15)            issues.push(`total cost ${fmt(recipe.totalCost)} exceeds $15`);
+  if (recipe.totalCost > 20)            issues.push(`total cost ${fmt(recipe.totalCost)} exceeds $20`);
   if (recipe.servings < 4)              issues.push(`servings (${recipe.servings}) under 4`);
   if (recipe.nutrition?.calories < 400) issues.push(`calories (${recipe.nutrition?.calories}) under 400`);
   if (!recipe.glutenFree)               issues.push('missing glutenFree field');
@@ -180,7 +180,7 @@ function pageLayout({ title, description, content, isRoot, absolute = false, inl
           </div>
         </a>
         <div class="header-right">
-          <p class="header-tagline">Affordable meals for real life. <strong>Under $15 for four.</strong></p>
+          <p class="header-tagline">Affordable meals for real life. <strong>Under $20 for four.</strong></p>
           <span class="cad-pill">CAD</span>
         </div>
       </div>
@@ -327,7 +327,7 @@ function renderIndexPage(recipes) {
       <div class="container">
         <div class="manifesto-inner">
           <div class="manifesto-kicker">&mdash; THE SITUATION &mdash;</div>
-          <p class="manifesto-body">Somewhere between the <span class="hl-rust">$9 red peppers</span> and the <span class="hl-rust">$22 ground beef</span>, grocery shopping became a hostile act. Overdraft Kitchen is the response. Meals that feed four for under <span class="hl-green">$15</span>, priced against what you're actually paying in Ottawa in 2026. No fancy ingredients, no wellness branding, no pretending this is fun. Just food that works when the math doesn't.</p>
+          <p class="manifesto-body">Somewhere between the <span class="hl-rust">$9 red peppers</span> and the <span class="hl-rust">$22 ground beef</span>, grocery shopping became a hostile act. Overdraft Kitchen is the response. Meals that feed four for under <span class="hl-green">$20</span>, priced against what you're actually paying in Ottawa in 2026. No fancy ingredients, no wellness branding, no pretending this is fun. Just food that works when the math doesn't.</p>
         </div>
       </div>
     </section>
@@ -336,7 +336,7 @@ function renderIndexPage(recipes) {
       <div class="container">
         <div class="stats-bar">
           <div class="stat">
-            <span class="stat-value stat-value--cream">Under $15</span>
+            <span class="stat-value stat-value--cream">Under $20</span>
             <span class="stat-label">Feeds Four People</span>
           </div>
           <div class="stat">
@@ -397,7 +397,7 @@ function renderIndexPage(recipes) {
 
   return pageLayout({
     title:       'Overdraft Kitchen — Affordable Recipes for Canadians',
-    description: 'Straightforward recipes for when money is tight. All recipes feed four people for under $15.',
+    description: 'Straightforward recipes for when money is tight. All recipes feed four people for under $20.',
     content,
     isRoot: true,
     inlineScripts: [FILTER_SCRIPT],
